@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="reedflow_today_title">今天</string>
+    <string name="reedflow_today_subtitle">完成一小段学习，再去做别的事。</string>
+    <string name="reedflow_today_start_review">开始复习</string>
+    <string name="reedflow_today_no_cards">现在没有待学习的卡片</string>
+    <string name="reedflow_today_no_cards_hint">可以添加一张卡片，或者浏览卡片库。</string>
+    <string name="reedflow_today_new">新卡</string>
+    <string name="reedflow_today_learning">学习中</string>
+    <string name="reedflow_today_review">复习</string>
+    <string name="reedflow_today_add_card">添加卡片</string>
+    <string name="reedflow_study_browse">浏览卡片</string>
+    <string name="reedflow_study_tools">学习工具</string>
+    <string name="reedflow_study_tools_title">本次学习</string>
+    <string name="reedflow_study_current_card">当前卡片</string>
+    <string name="reedflow_study_flow">学习流程</string>
+    <string name="reedflow_study_edit_card">编辑卡片</string>
+    <string name="reedflow_study_card_info">卡片信息</string>
+    <string name="reedflow_study_mark_note">标记笔记</string>
+    <string name="reedflow_study_replay_audio">重播音频</string>
+    <string name="reedflow_study_undo">撤销上一步</string>
+    <string name="reedflow_study_bury_card">暂时隐藏卡片</string>
+    <string name="reedflow_study_suspend_card">暂停卡片</string>
+    <string name="reedflow_study_deck_options">牌组设置</string>
+    <string name="reedflow_study_reset_progress">重置卡片进度</string>
+    <string name="reedflow_study_auto_advance">自动推进</string>
+    <plurals name="reedflow_today_due_count">
+        <item quantity="other">%1$d 张卡片待完成</item>
+    </plurals>
+</resources>

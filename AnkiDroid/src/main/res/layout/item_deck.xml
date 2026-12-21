@@ -10,10 +10,13 @@
     android:background="?attr/selectableItemBackground"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
+    android:minHeight="64dp"
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:paddingStart="@dimen/deck_picker_left_padding"
     android:paddingEnd="@dimen/deck_picker_right_padding"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
     tools:background="@android:color/holo_orange_light">
 
     <ImageButton
@@ -48,8 +51,8 @@
             android:maxLines="2"
             android:ellipsize="end"
             android:textColor="?android:textColorPrimary"
-            android:textSize="20sp"
-            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textStyle="normal"
             tools:text="Deck name" />
     </LinearLayout>
 

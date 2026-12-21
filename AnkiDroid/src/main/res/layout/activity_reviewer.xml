@@ -19,7 +19,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_alignParentTop="true"
-            android:background="?attr/appBarColor">
+            android:background="?attr/appBarColor"
+            android:elevation="0dp">
 
             <include layout="@layout/include_toolbar"/>
         </FrameLayout>

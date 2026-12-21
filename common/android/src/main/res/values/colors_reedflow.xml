@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <color name="reedflow_paper">#F7F6F4</color>
+    <color name="reedflow_paper_elevated">#EDECEA</color>
+    <color name="reedflow_paper_selected">#E4E2DE</color>
+    <color name="reedflow_paper_pressed">#DAD8D3</color>
+    <color name="reedflow_ink">#484847</color>
+    <color name="reedflow_ink_secondary">#6D6C6B</color>
+    <color name="reedflow_ink_muted">#92918F</color>
+    <color name="reedflow_hairline">#E3E1DD</color>
+    <color name="reedflow_new">#6E6D75</color>
+    <color name="reedflow_learning">#8A706A</color>
+    <color name="reedflow_review">#657566</color>
+    <color name="reedflow_zero">#B7B5B1</color>
+    <color name="reedflow_again_background">#E8DBD6</color>
+    <color name="reedflow_hard_background">#E9E6DF</color>
+    <color name="reedflow_good_background">#DDE7DC</color>
+    <color name="reedflow_easy_background">#DDE6E9</color>
+    <color name="reedflow_answer_text">#484847</color>
+
+    <color name="reedflow_dark_paper">#191A18</color>
+    <color name="reedflow_dark_elevated">#292A27</color>
+    <color name="reedflow_dark_selected">#343530</color>
+    <color name="reedflow_dark_pressed">#42433D</color>
+    <color name="reedflow_dark_ink">#E8E5DF</color>
+    <color name="reedflow_dark_secondary">#B7B4AD</color>
+    <color name="reedflow_dark_muted">#85827B</color>
+    <color name="reedflow_dark_hairline">#343530</color>
+    <color name="reedflow_dark_new">#B9B7C4</color>
+    <color name="reedflow_dark_learning">#D2AAA0</color>
+    <color name="reedflow_dark_review">#B8CDB8</color>
+    <color name="reedflow_dark_zero">#65635E</color>
+    <color name="reedflow_dark_again_background">#493A36</color>
+    <color name="reedflow_dark_hard_background">#48453D</color>
+    <color name="reedflow_dark_good_background">#364338</color>
+    <color name="reedflow_dark_easy_background">#364349</color>
+</resources>

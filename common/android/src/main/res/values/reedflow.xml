@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="reedflow_today_title">Today</string>
+    <string name="reedflow_today_subtitle">Finish a short session and move on.</string>
+    <string name="reedflow_today_start_review">Start review</string>
+    <string name="reedflow_today_no_cards">Nothing is due right now</string>
+    <string name="reedflow_today_no_cards_hint">Add a card or browse your collection.</string>
+    <string name="reedflow_today_new">New</string>
+    <string name="reedflow_today_learning">Learning</string>
+    <string name="reedflow_today_review">Review</string>
+    <string name="reedflow_today_add_card">Add card</string>
+    <string name="reedflow_study_browse">Browse cards</string>
+    <string name="reedflow_study_tools">Study tools</string>
+    <string name="reedflow_study_tools_title">This study session</string>
+    <string name="reedflow_study_current_card">Current card</string>
+    <string name="reedflow_study_flow">Study flow</string>
+    <string name="reedflow_study_edit_card">Edit card</string>
+    <string name="reedflow_study_card_info">Card info</string>
+    <string name="reedflow_study_mark_note">Mark note</string>
+    <string name="reedflow_study_replay_audio">Replay audio</string>
+    <string name="reedflow_study_undo">Undo last action</string>
+    <string name="reedflow_study_bury_card">Bury card</string>
+    <string name="reedflow_study_suspend_card">Suspend card</string>
+    <string name="reedflow_study_deck_options">Deck options</string>
+    <string name="reedflow_study_reset_progress">Reset card progress</string>
+    <string name="reedflow_study_auto_advance">Auto advance</string>
+    <plurals name="reedflow_today_due_count">
+        <item quantity="one">%1$d card ready</item>
+        <item quantity="other">%1$d cards ready</item>
+    </plurals>
+</resources>

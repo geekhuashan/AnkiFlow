@@ -92,6 +92,7 @@ import com.ichi2.anki.common.utils.ext.showRemainingDueCounts
 import com.ichi2.anki.libanki.Card
 import com.ichi2.anki.libanki.CardId
 import com.ichi2.anki.libanki.Collection
+import com.ichi2.anki.libanki.Decks
 import com.ichi2.anki.libanki.QueueType
 import com.ichi2.anki.libanki.redoLabel
 import com.ichi2.anki.libanki.sched.Counts
@@ -132,6 +133,8 @@ import com.ichi2.anki.snackbar.showSnackbar
 import com.ichi2.anki.startup.ensureStorageIsReady
 import com.ichi2.anki.ui.internationalization.sentenceCase
 import com.ichi2.anki.ui.windows.reviewer.ReviewerFragment
+import com.ichi2.anki.ui.windows.reviewer.ReedFlowStudyToolsBottomSheet
+import com.ichi2.anki.common.destinations.BrowserDestination
 import com.ichi2.anki.utils.ext.cardStatsNoCardClean
 import com.ichi2.anki.utils.ext.flag
 import com.ichi2.anki.utils.ext.getLongOrNull
@@ -162,7 +165,8 @@ import com.ichi2.anki.common.android.R as CommonR
 open class Reviewer :
     AbstractFlashcardViewer(),
     ReviewerUi,
-    BindingProcessor<ReviewerBinding, ViewerCommand> {
+    BindingProcessor<ReviewerBinding, ViewerCommand>,
+    ReedFlowStudyToolsBottomSheet.Listener {
     private var queueState: CurrentQueueState? = null
     private val customSchedulingKey = TimeManager.time.intTimeMS().toString()
     private var hasDrawerSwipeConflicts = false
@@ -247,9 +251,9 @@ open class Reviewer :
         if (!ensureStorageIsReady()) {
             return
         }
-        if (Prefs.devBottomNavEnabled && resources.getBoolean(R.bool.bottom_navigation_available)) {
-            showBackIcon()
-        }
+        // ReedFlow treats review as a focused session. The top-left action returns to
+        // the deck entry instead of opening the global navigation drawer.
+        showBackIcon()
         colorPalette = findViewById(R.id.whiteboard_editor)
         answerTimer = AnswerTimer(findViewById(R.id.card_time))
         textBarNew = findViewById(R.id.new_number)
@@ -259,10 +263,7 @@ open class Reviewer :
         micToolBarLayer = findViewById(R.id.mic_tool_bar_layer)
         processor = BindingMap(sharedPrefs(), ViewerCommand.entries, this)
         setupEdgeToEdge()
-        if (!sharedPrefs().getBoolean("showDeckTitle", false)) {
-            // avoid showing "AnkiDroid"
-            supportActionBar?.title = ""
-        }
+        toolbar.setNavigationOnClickListener { closeReviewer(RESULT_OK) }
         startLoadingCollection()
         registerOnForgetHandler { listOf(currentCardId!!) }
         previousCardId = savedInstanceState?.getLongOrNull(STATE_PREVIOUS_CARD_ID)
@@ -396,11 +397,9 @@ open class Reviewer :
         val answerButtonsAtBottom = answerButtonsPosition == "bottom"
         val immersive = fullscreenMode.isFullScreenReview()
         enableEdgeToEdge(
-            // the status bar sits over the app bar, which is dark in every theme except E-Ink
+            // the status bar sits over the app bar and follows the ReedFlow surface palette
             statusBarStyle =
-                SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) {
-                    currentTheme != DayTheme.EINK
-                },
+                SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { Themes.isNightTheme },
             navigationBarStyle =
                 if (answerButtonsAtBottom) {
                     // The answer area is `showAnswerColor` (dark) in every theme.
@@ -880,6 +879,14 @@ open class Reviewer :
             R.id.action_add_note_reviewer -> {
                 Timber.i("Reviewer:: Add note button pressed")
                 addNote()
+            }
+            R.id.action_browse_reviewer -> {
+                Timber.i("Reviewer:: Browse cards button pressed")
+                navigate(BrowserDestination.ToDeck(getColUnsafe.decks.current().id))
+            }
+            R.id.action_tools_reviewer -> {
+                Timber.i("Reviewer:: Study tools button pressed")
+                ReedFlowStudyToolsBottomSheet().show(supportFragmentManager, ReedFlowStudyToolsBottomSheet.TAG)
             }
             R.id.action_card_info -> {
                 Timber.i("Card Viewer:: Card Info")
@@ -1485,6 +1492,27 @@ open class Reviewer :
     override fun updateActionBar() {
         super.updateActionBar()
         updateScreenCounts()
+        currentCard?.let { card ->
+            supportActionBar?.title = Decks.basename(getColUnsafe.decks.name(card.did))
+        }
+    }
+
+    override fun onReedFlowStudyToolSelected(action: ReedFlowStudyToolsBottomSheet.Action) {
+        when (action) {
+            ReedFlowStudyToolsBottomSheet.Action.EDIT -> editCard()
+            ReedFlowStudyToolsBottomSheet.Action.CARD_INFO -> openCardInfo()
+            ReedFlowStudyToolsBottomSheet.Action.MARK -> onMark(currentCard)
+            ReedFlowStudyToolsBottomSheet.Action.REPLAY -> playMedia(doMediaReplay = true)
+            ReedFlowStudyToolsBottomSheet.Action.UNDO -> undo()
+            ReedFlowStudyToolsBottomSheet.Action.BURY -> buryCard()
+            ReedFlowStudyToolsBottomSheet.Action.SUSPEND -> suspendCard()
+            ReedFlowStudyToolsBottomSheet.Action.DECK_OPTIONS -> {
+                val intent = com.ichi2.anki.pages.DeckOptions.getIntent(this, getColUnsafe.decks.current().id)
+                deckOptionsLauncher.launch(intent)
+            }
+            ReedFlowStudyToolsBottomSheet.Action.RESET_PROGRESS -> showResetCardDialog()
+            ReedFlowStudyToolsBottomSheet.Action.AUTO_ADVANCE -> toggleAutoAdvance()
+        }
     }
 
     private fun updateWhiteboardEditorPosition() {

@@ -12,14 +12,14 @@
         android:icon="@drawable/ic_undo_white"
         android:title="@string/undo"
         ankidroid:actionProviderClass="com.ichi2.ui.RtlCompliantActionProvider"
-        ankidroid:showAsAction="always"/>
+        ankidroid:showAsAction="never"/>
     <item
         android:id="@+id/action_redo"
         android:enabled="false"
         android:icon="@drawable/ic_redo"
         android:title="@string/redo"
         ankidroid:actionProviderClass="com.ichi2.ui.RtlCompliantActionProvider"
-        ankidroid:showAsAction="always"/>
+        ankidroid:showAsAction="never"/>
     <item
         android:id="@+id/action_toggle_eraser"
         android:icon="@drawable/ic_eraser"
@@ -65,7 +65,7 @@
         android:id="@+id/action_flag"
         tools:title="Flag card"
         android:icon="@drawable/ic_flag_transparent"
-        ankidroid:showAsAction="always" >
+        ankidroid:showAsAction="never" >
         <menu>
             <item
                 android:id="@id/flag_none"
@@ -105,12 +105,22 @@
         android:id="@+id/action_edit"
         android:icon="@drawable/ic_mode_edit_white"
         android:title="@string/cardeditor_title_edit_card"
-        ankidroid:showAsAction="ifRoom"/>
+        ankidroid:showAsAction="always"/>
     <item
         android:id="@+id/action_add_note_reviewer"
         android:title="@string/menu_add_note"
         android:icon="@drawable/ic_add"
-        ankidroid:showAsAction="never"/>
+        ankidroid:showAsAction="always"/>
+    <item
+        android:id="@+id/action_browse_reviewer"
+        android:title="@string/reedflow_study_browse"
+        android:icon="@drawable/ic_search_white"
+        ankidroid:showAsAction="always"/>
+    <item
+        android:id="@+id/action_tools_reviewer"
+        android:title="@string/reedflow_study_tools"
+        android:icon="@drawable/ic_tune_white"
+        ankidroid:showAsAction="always"/>
     <item
         android:id="@+id/action_card_info"
         android:icon="@drawable/ic_dialog_info"
@@ -172,7 +182,7 @@
         android:id="@+id/action_mark_card"
         android:icon="@drawable/ic_star_border_white"
         tools:title="Mark note"
-        ankidroid:showAsAction="ifRoom"/>
+        ankidroid:showAsAction="never"/>
     <item
         android:id="@+id/action_schedule"
         android:title="@string/card_editor_reschedule_card"

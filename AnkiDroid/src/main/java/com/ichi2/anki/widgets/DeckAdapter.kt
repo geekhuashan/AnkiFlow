@@ -53,7 +53,7 @@ class DeckAdapter(
     private val newCountColor: Int
     private val learnCountColor: Int
     private val reviewCountColor: Int
-    private val rowCurrentDrawable: Int = CommonR.drawable.item_background_selected
+    private val rowCurrentDrawable: Int = CommonR.drawable.reedflow_selected_row
     private val deckNameDefaultColor: Int
     private val deckNameDynColor: Int
     private val expandImage: Drawable

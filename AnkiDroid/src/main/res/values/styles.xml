@@ -58,6 +58,9 @@
     <style name="HardButton">
         <item name="answerButtonBackground">?attr/hardButtonBackground</item>
     </style>
+    <style name="ShowAnswerButton">
+        <item name="answerButtonBackground">?attr/showAnswerButtonBackground</item>
+    </style>
     <style name="GoodButton">
         <item name="answerButtonBackground">?attr/goodButtonBackground</item>
     </style>

@@ -185,7 +185,6 @@ import com.ichi2.anki.reviewreminders.ReviewRemindersDatabase
 import com.ichi2.anki.reviewreminders.ScheduleRemindersFragment
 import com.ichi2.anki.servicelayer.ScopedStorageService
 import com.ichi2.anki.settings.Prefs
-import com.ichi2.anki.settings.enums.DayTheme
 import com.ichi2.anki.settings.uiConfigPrefs
 import com.ichi2.anki.shareddeck.SharedDecksActivity
 import com.ichi2.anki.snackbar.BaseSnackbarBuilderProvider
@@ -516,9 +515,7 @@ open class DeckPicker :
         lastFocusedDeck = savedInstanceState?.getLong(STATE_LAST_FOCUSED_DECK)?.takeIf { it != 0L }
         enableEdgeToEdge(
             statusBarStyle =
-                SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) {
-                    Themes.currentTheme != DayTheme.EINK
-                },
+                SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { Themes.isNightTheme },
             navigationBarStyle = BottomFadeFrameLayout.navigationBarStyle(),
         )
 
@@ -627,6 +624,13 @@ open class DeckPicker :
                     },
                 initiallyOpen = savedInstanceState?.getBoolean("mIsFABOpen") == true,
             )
+
+        deckPickerBinding.todayHeader.todayStartReview.setOnClickListener {
+            startReedFlowReview()
+        }
+        deckPickerBinding.todayHeader.todayAddCard.setOnClickListener {
+            viewModel.addNote(viewModel.focusedDeck, setAsCurrent = true)
+        }
 
         shortAnimDuration = resources.getInteger(android.R.integer.config_shortAnimTime)
 
@@ -966,6 +970,7 @@ open class DeckPicker :
         }
 
         fun onDeckListChanged(deckList: FlattenedDeckList) {
+            updateTodayHeader()
             // Filtering must not recreate the study options fragment: its menu invalidation closes search.
             deckListAdapter.submit(
                 data = deckList.data,
@@ -2496,6 +2501,55 @@ open class DeckPicker :
     private fun openReviewer() {
         Timber.i("Opening Reviewer")
         reviewLauncher.navigate(ReviewDeckDestination.CurrentDeck)
+    }
+
+    /** Starts the shortest review path from the ReedFlow home header. */
+    private fun startReedFlowReview() {
+        launchCatchingTask {
+            val targetDeckId =
+                viewModel.dueTree
+                    ?.children
+                    ?.firstOrNull { it.hasCardsReadyToStudy() }
+                    ?.did
+                    ?: viewModel.focusedDeck
+
+            if (targetDeckId == null) {
+                showSnackbar(CommonString.empty_deck)
+                return@launchCatchingTask
+            }
+
+            withCol {
+                decks.select(targetDeckId)
+            }
+            viewModel.focusedDeck = targetDeckId
+            openReviewer()
+        }
+    }
+
+    private fun updateTodayHeader() {
+        val counts =
+            viewModel.dueTree
+                ?.children
+                ?.fold(Triple(0, 0, 0)) { total, deck ->
+                    Triple(
+                        total.first + deck.newCount,
+                        total.second + deck.lrnCount,
+                        total.third + deck.revCount,
+                    )
+                }
+                ?: Triple(0, 0, 0)
+        val total = counts.first + counts.second + counts.third
+        deckPickerBinding.todayHeader.apply {
+            todayDueCount.text = resources.getQuantityString(CommonR.plurals.reedflow_today_due_count, total, total)
+            todayNewCount.text = counts.first.toString()
+            todayLearningCount.text = counts.second.toString()
+            todayReviewCount.text = counts.third.toString()
+            todayStartReview.isEnabled = total > 0
+            todayDueHint.isVisible = total == 0
+            if (total == 0) {
+                todayDueHint.setText(CommonR.string.reedflow_today_no_cards)
+            }
+        }
     }
 
     private fun createSubDeckDialog(did: DeckId) {

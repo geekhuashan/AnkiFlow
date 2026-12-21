@@ -39,6 +39,15 @@ AnkiFlow 是一个兼容 Anki 生态的 Android 学习客户端。项目基于�
 AnkiDroid/build/outputs/apk/full/debug/AnkiDroid-full-arm64-v8a-debug.apk
 ```
 
+## 下载 APK
+
+可以直接下载当前 `main` 构建的 Android debug APK。
+
+[下载 AnkiFlow Android APK（arm64-v8a）](artifacts/AnkiFlow-full-arm64-v8a-debug.apk)
+
+该 APK 使用 `:AnkiDroid:assembleFullDebug` 生成，适用于 arm64-v8a Android 设备。SHA-256 校验值保存在
+[AnkiFlow-full-arm64-v8a-debug.apk.sha256](artifacts/AnkiFlow-full-arm64-v8a-debug.apk.sha256)。
+
 ## 项目关系和许可证
 
 AnkiFlow 是 AnkiDroid 的独立开发 fork，不代表 AnkiDroid 官方项目，也没有改变 AnkiDroid 的上游归属。

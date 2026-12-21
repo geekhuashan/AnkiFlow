@@ -72,3 +72,8 @@ hs_err_pid*
 
 # Claude Code related
 /.claude/worktrees/
+
+# Keep the current downloadable AnkiFlow APK in the public repository
+!artifacts/
+!artifacts/*.apk
+!artifacts/*.sha256

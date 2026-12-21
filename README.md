@@ -1,12 +1,12 @@
-# AnkiDroid StudyFlow
+# AnkiFlow
 
-AnkiDroid StudyFlow 是一个兼容 Anki 生态的 Android 学习客户端。项目基于开源的
+AnkiFlow 是一个兼容 Anki 生态的 Android 学习客户端。项目基于开源的
 [AnkiDroid](https://github.com/ankidroid/Anki-Android) 开发，重新设计学习流程和界面，目标是让复习、添加卡片和管理牌组更连贯。
 
 ## 当前方向
 
 - 以 Android 客户端为当前开发重点
-- 使用 StudyFlow 的视觉语言和 Material 3 组件
+- 使用 AnkiFlow 的视觉语言和 Material 3 组件
 - 将首页设计成 Today 学习工作区，直接呈现今日待学习内容
 - 将 Reviewer 设计成专注的学习工作区，提供当前牌组、当前卡片和学习工具入口
 - 保持 Anki 卡片、牌组、调度和同步生态的兼容性
@@ -20,7 +20,7 @@ AnkiDroid StudyFlow 是一个兼容 Anki 生态的 Android 学习客户端。项
 - 从 Today 首页直接开始复习或添加卡片
 - Reviewer 顶部的返回牌组、编辑卡片、添加卡片和浏览当前牌组入口
 - Reviewer 学习工具面板
-- StudyFlow 品牌名称、颜色主题和牌组列表视觉样式
+- AnkiFlow 品牌名称、颜色主题和牌组列表视觉样式
 - 中文（简体）界面资源
 
 学习算法、Anki 数据模型、牌组调度和 AnkiWeb 相关能力继续沿用 AnkiDroid 的实现。部分新交互仍需要在 Android 设备上继续验收和细化。
@@ -41,7 +41,7 @@ AnkiDroid/build/outputs/apk/full/debug/AnkiDroid-full-arm64-v8a-debug.apk
 
 ## 项目关系和许可证
 
-AnkiDroid StudyFlow 是 AnkiDroid 的独立开发 fork，不代表 AnkiDroid 官方项目，也没有改变 AnkiDroid 的上游归属。
+AnkiFlow 是 AnkiDroid 的独立开发 fork，不代表 AnkiDroid 官方项目，也没有改变 AnkiDroid 的上游归属。
 
 - AnkiDroid 主体使用 [GPL-3.0-or-later](COPYING)
 - 部分后端代码使用 [AGPL-3.0](https://github.com/ankitects/anki/blob/main/LICENSE)

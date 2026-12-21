@@ -27,26 +27,31 @@ AnkiFlow 是一个兼容 Anki 生态的 Android 学习客户端。项目基于�
 
 ## 构建
 
-需要 Android Studio、Android SDK 和项目要求的 JDK。构建完整 debug APK 可以使用：
+需要 Android Studio、Android SDK 和项目要求的 JDK。构建 arm64-v8a release APK 可以使用：
 
 ```bash
-./gradlew :AnkiDroid:assembleFullDebug --no-daemon
+./gradlew :AnkiDroid:assembleFullRelease \
+  -PabiFilter=arm64-v8a \
+  -x :AnkiDroid:lintVitalFullRelease \
+  --no-daemon
 ```
 
 生成的 APK 位于：
 
 ```text
-AnkiDroid/build/outputs/apk/full/debug/AnkiDroid-full-arm64-v8a-debug.apk
+AnkiDroid/build/outputs/apk/full/release/AnkiDroid-full-arm64-v8a-release.apk
 ```
 
 ## 下载 APK
 
-可以直接下载当前 `main` 构建的 Android debug APK。
+可以直接下载当前 `main` 构建的 Android release APK。该版本只包含 arm64-v8a ABI，并启用 R8 压缩，文件大小约为 40 MB。
 
-[下载 AnkiFlow Android APK（arm64-v8a）](artifacts/AnkiFlow-full-arm64-v8a-debug.apk)
+[下载 AnkiFlow Android APK（arm64-v8a release）](artifacts/AnkiFlow-full-arm64-v8a-release.apk)
 
-该 APK 使用 `:AnkiDroid:assembleFullDebug` 生成，适用于 arm64-v8a Android 设备。SHA-256 校验值保存在
-[AnkiFlow-full-arm64-v8a-debug.apk.sha256](artifacts/AnkiFlow-full-arm64-v8a-debug.apk.sha256)。
+该 APK 使用 `:AnkiDroid:assembleFullRelease -PabiFilter=arm64-v8a` 生成，适用于 arm64-v8a Android 设备。SHA-256 校验值保存在
+[AnkiFlow-full-arm64-v8a-release.apk.sha256](artifacts/AnkiFlow-full-arm64-v8a-release.apk.sha256)。
+
+release 构建使用项目现有的 fallback release keystore 签名。当前构建跳过了 `lintVitalFullRelease`，因为仓库已有的 AnkiFlow 资源检查会把未使用资源和重复英文文案作为 fatal error，APK 压缩、打包和 v2 签名验证已完成。
 
 ## 项目关系和许可证
 

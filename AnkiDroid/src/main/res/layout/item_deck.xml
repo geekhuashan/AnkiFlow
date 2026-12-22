@@ -10,13 +10,13 @@
     android:background="?attr/selectableItemBackground"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:minHeight="64dp"
+    android:minHeight="76dp"
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:paddingStart="@dimen/deck_picker_left_padding"
     android:paddingEnd="@dimen/deck_picker_right_padding"
-    android:paddingTop="8dp"
-    android:paddingBottom="8dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp"
     tools:background="@android:color/holo_orange_light">
 
     <ImageButton
@@ -51,7 +51,7 @@
             android:maxLines="2"
             android:ellipsize="end"
             android:textColor="?android:textColorPrimary"
-            android:textSize="18sp"
+            android:textSize="17sp"
             android:textStyle="normal"
             tools:text="Deck name" />
     </LinearLayout>
@@ -63,7 +63,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:minHeight="48dp"
-        android:minWidth="70dp"
+        android:minWidth="86dp"
         android:gravity="end"
         android:layout_alignParentEnd="true"
         android:layout_centerVertical="true" >
@@ -73,9 +73,10 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:background="@color/transparent"
             android:gravity="center"
+            android:paddingStart="7dip"
             android:paddingEnd="5dip"
+            android:background="@drawable/reedflow_count_pill"
             android:textSize="14sp"
             tools:text="10" />
 
@@ -85,9 +86,10 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:background="@color/transparent"
             android:gravity="center"
+            android:paddingStart="7dip"
             android:paddingEnd="5dip"
+            android:background="@drawable/reedflow_count_pill"
             android:textSize="14sp"
             tools:text="42" />
 
@@ -98,9 +100,11 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:layout_marginEnd="6dip"
-            android:background="@color/transparent"
             android:gravity="center"
+            android:paddingStart="7dip"
             android:textSize="14sp"
+            android:paddingEnd="7dip"
+            android:background="@drawable/reedflow_count_pill"
             tools:text="13" />
     </LinearLayout>
 </RelativeLayout>

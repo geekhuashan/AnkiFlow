@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <resources>
+    <string name="reedflow_brand_label">专注学习空间</string>
+    <string name="reedflow_decks_title">我的牌组</string>
+    <string name="reedflow_today_focus_label">今天先完成</string>
     <string name="reedflow_today_title">今天</string>
     <string name="reedflow_today_subtitle">完成一小段学习，再去做别的事。</string>
     <string name="reedflow_today_start_review">开始复习</string>

@@ -78,7 +78,7 @@
         <item name="buttonRippleColor">#BABABA</item>
         <item name="buttonForegroundColor">#757575</item>
         <!-- Images -->
-        <item name="navDrawerImage">@drawable/nav_drawer_logo_dark_theme</item>
+        <item name="navDrawerImage">@drawable/ankiflow_mark</item>
         <item name="clozeColor">#1976D2</item>
         <item name="popupBackgroundColor">@color/reedflow_dark_elevated</item>
         <item name="android:windowLightStatusBar">false</item>

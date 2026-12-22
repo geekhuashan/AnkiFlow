@@ -4,11 +4,13 @@
     <style name="Base.Theme.AnkiDroid" parent="@style/Theme.Material3.DayNight.NoActionBar">
         <!-- Android colors -->
         <item name="colorPrimary">@color/reedflow_ink</item>
+        <item name="colorOnPrimary">@color/reedflow_paper</item>
         <item name="colorSurface">@color/reedflow_paper</item>
         <item name="colorOnSurface">@color/reedflow_ink</item>
         <item name="colorOnBackground">@color/reedflow_ink</item>
         <item name="colorSecondary">@color/reedflow_ink_secondary</item>
-        <item name="colorPrimaryContainer">@color/reedflow_paper_elevated</item>
+        <item name="colorOnSecondary">@color/reedflow_paper</item>
+        <item name="colorPrimaryContainer">@color/reedflow_paper_card</item>
         <item name="colorOnPrimaryContainer">@color/reedflow_ink</item>
         <item name="colorSecondaryContainer">@color/reedflow_paper_selected</item>
         <item name="colorOnSecondaryContainer">@color/reedflow_ink</item>
@@ -24,8 +26,8 @@
         <item name="colorOnTertiary">@color/reedflow_paper</item>
         <item name="colorTertiaryContainer">@color/reedflow_paper_selected</item>
         <item name="colorOnTertiaryContainer">@color/reedflow_ink</item>
-        <item name="colorSurfaceContainerHigh">@color/reedflow_paper_elevated</item>
-        <item name="colorSurfaceContainer">@color/reedflow_paper</item>
+        <item name="colorSurfaceContainerHigh">@color/reedflow_paper_card</item>
+        <item name="colorSurfaceContainer">@color/reedflow_paper_elevated</item>
         <item name="android:colorBackground">@color/reedflow_paper</item>
         <item name="android:windowBackground">@color/reedflow_paper</item>
         <item name="preferenceCategoryTitleTextColor">@color/reedflow_ink_secondary</item>
@@ -34,7 +36,10 @@
         <item name="navDrawerItemBackground">@drawable/drawer_item_background_light</item>
         <!-- Action bar styles -->
         <item name="appBarColor">@color/reedflow_paper</item>
+        <item name="actionBarTextColor">@color/reedflow_ink</item>
         <item name="bottomNavActiveIconColor">@color/reedflow_ink</item>
+        <item name="fabNormalColor">@color/reedflow_ink</item>
+        <item name="fabPressedColor">@color/reedflow_ink_secondary</item>
         <!-- Deck list colors -->
         <item name="selectedRowBackgroundColor">@color/reedflow_paper_selected</item>
         <item name="dynDeckColor">@color/reedflow_ink_secondary</item>
@@ -49,21 +54,26 @@
         <item name="hardButtonBackground">@color/reedflow_hard_background</item>
         <item name="goodButtonBackground">@color/reedflow_good_background</item>
         <item name="easyButtonBackground">@color/reedflow_easy_background</item>
-        <item name="topBarColor">@color/reedflow_paper_elevated</item>
+        <item name="topBarColor">@color/reedflow_paper_card</item>
         <item name="maxTimerColor">@color/material_red_500</item>
         <item name="colorSurfaceDim">@color/reedflow_paper_elevated</item>
-        <item name="colorSurfaceBright">@color/reedflow_paper</item>
-        <item name="againTextColor">@color/reedflow_learning</item>
-        <item name="hardTextColor">@color/reedflow_ink_secondary</item>
-        <item name="goodTextColor">@color/reedflow_review</item>
-        <item name="easyTextColor">@color/reedflow_ink_secondary</item>
+        <item name="colorSurfaceBright">@color/reedflow_paper_card</item>
+        <item name="againTextColor">@color/reedflow_again_text</item>
+        <item name="hardTextColor">@color/reedflow_hard_text</item>
+        <item name="goodTextColor">@color/reedflow_good_text</item>
+        <item name="easyTextColor">@color/reedflow_easy_text</item>
+        <item name="againButtonTextColor">@color/reedflow_again_text</item>
+        <item name="hardButtonTextColor">@color/reedflow_hard_text</item>
+        <item name="goodButtonTextColor">@color/reedflow_good_text</item>
+        <item name="easyButtonTextColor">@color/reedflow_easy_text</item>
         <item name="againBackgroundColor">@color/reedflow_again_background</item>
         <item name="hardBackgroundColor">@color/reedflow_hard_background</item>
         <item name="goodBackgroundColor">@color/reedflow_good_background</item>
         <item name="easyBackgroundColor">@color/reedflow_easy_background</item>
         <!-- Study Screen button drawables -->
         <item name="showAnswerButtonBackground">@color/reedflow_ink</item>
-        <item name="showAnswerColor">@color/reedflow_ink</item>
+        <item name="showAnswerColor">@color/reedflow_paper</item>
+        <item name="showAnswerTextColor">@color/reedflow_paper</item>
         <!-- Card Browser Colors -->
         <item name="cardBrowserDivider">#CCCCCC</item>
         <!-- Browser colors -->
@@ -98,10 +108,8 @@
     </style>
 
     <style name="Theme.AnkiDroid" parent="Base.Theme.AnkiDroid">
-        <item name="colorOnPrimary">@color/white</item>
         <item name="android:textColorHint">@color/hint_text_color</item>
-        <item name="colorOnSecondary">@color/white</item>
-        <item name="colorSurfaceContainerHighest">?attr/colorSurfaceContainer</item>
+        <item name="colorSurfaceContainerHighest">?attr/colorSurfaceContainerHigh</item>
         <item name="colorSurfaceContainerLow">?android:attr/colorBackground</item>
         <item name="colorSurfaceContainerLowest">?android:attr/colorBackground</item>
         <item name="colorPrimaryFixed">@color/material_light_blue_100</item>
@@ -127,24 +135,15 @@
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
         <item name="windowActionModeOverlay">true</item>
-        <item name="actionBarTextColor">@color/reedflow_ink</item>
         <item name="actionModeBackground">?attr/appBarColor</item>
         <!-- Bottom navigation -->
         <item name="bottomNavIndicatorColor">?attr/appBarColor</item>
-        <item name="showAnswerTextColor">@color/reedflow_paper</item>
-        <item name="againButtonTextColor">@color/reedflow_answer_text</item>
-        <item name="hardButtonTextColor">@color/reedflow_answer_text</item>
-        <item name="goodButtonTextColor">@color/reedflow_answer_text</item>
-        <item name="easyButtonTextColor">@color/reedflow_answer_text</item>
         <item name="againIconColor">?againTextColor</item>
         <item name="hardIconColor">?hardTextColor</item>
         <item name="goodIconColor">?goodTextColor</item>
         <item name="easyIconColor">?easyTextColor</item>
         <item name="answerButtonRef">@drawable/footer_button</item>
         <item name="answerButtonRippleRef">@drawable/footer_button_ripple</item>
-        <!-- FAB -->
-        <item name="fabNormalColor">@color/reedflow_ink</item>
-        <item name="fabPressedColor">@color/reedflow_ink_secondary</item>
         <item name="overflowAndPopupMenuIconColor">@color/overflow_menu_icon_color</item>
         <!-- Dialog styles -->
         <item name="dialogBackground">?attr/colorSurface</item>

@@ -4,15 +4,15 @@
     android:id="@+id/top_bar"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginStart="12dp"
+    android:layout_marginStart="16dp"
     android:layout_marginTop="2dp"
-    android:layout_marginEnd="12dp"
-    android:layout_marginBottom="4dp"
-    android:minHeight="46dp"
-    android:paddingStart="14dp"
-    android:paddingEnd="14dp"
-    android:paddingTop="5dp"
-    android:paddingBottom="5dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="6dp"
+    android:minHeight="40dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
     android:gravity="center_vertical"
     android:background="@drawable/reedflow_reviewer_topbar">
         <com.ichi2.ui.FixedTextView
@@ -21,7 +21,8 @@
             android:layout_height="wrap_content"
             android:text=""
             android:textColor="?attr/newCountColor"
-            android:textSize="14sp"
+            android:textSize="13.5sp"
+            android:textStyle="bold"
             tools:text="13"
             />
         <com.ichi2.ui.FixedTextView
@@ -29,10 +30,11 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_toEndOf="@+id/new_number"
-            android:paddingStart="8dp"
+            android:paddingStart="10dp"
             android:text=""
             android:textColor="?attr/learnCountColor"
-            android:textSize="14sp"
+            android:textSize="13.5sp"
+            android:textStyle="bold"
             tools:text="3"
             />
 
@@ -41,10 +43,11 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_toEndOf="@+id/learn_number"
-            android:paddingStart="8dp"
+            android:paddingStart="10dp"
             android:text=""
             android:textColor="?attr/reviewCountColor"
-            android:textSize="14sp"
+            android:textSize="13.5sp"
+            android:textStyle="bold"
             tools:text="7"
             />
 
@@ -57,7 +60,7 @@
             android:minEms="4"
             android:gravity="center"
             android:text=""
-            android:textSize="14sp"
+            android:textSize="13.5sp"
             tools:text="•••"
             tools:textColor="@color/material_green_500"
             />
@@ -98,7 +101,8 @@
             android:layout_height="wrap_content"
             android:layout_alignParentEnd="true"
             android:gravity="end"
-            android:textSize="14sp"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="13sp"
             android:visibility="invisible"
             tools:visibility="visible"
             />

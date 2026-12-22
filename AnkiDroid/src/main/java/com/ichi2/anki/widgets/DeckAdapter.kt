@@ -134,15 +134,17 @@ class DeckAdapter(
         val binding = holder.binding
         val node = getItem(position)
         // Set the expander icon and padding according to whether or not there are any subdecks
+        val topPadding = binding.deckLayout.paddingTop
+        val bottomPadding = binding.deckLayout.paddingBottom
         if (hasSubdecks) {
-            binding.deckLayout.setPaddingRelative(startPaddingSmall, 0, endPadding, 0)
+            binding.deckLayout.setPaddingRelative(startPaddingSmall, topPadding, endPadding, bottomPadding)
             binding.deckExpander.isVisible = true
             // Create the correct expander for this deck
             runBlocking { setDeckExpander(binding.deckExpander, holder.binding.indentView, node) }
         } else {
             binding.deckExpander.isGone = true
             binding.indentView.minimumWidth = 0
-            binding.deckLayout.setPaddingRelative(startPadding, 0, endPadding, 0)
+            binding.deckLayout.setPaddingRelative(startPadding, topPadding, endPadding, bottomPadding)
         }
         if (node.canCollapse) {
             binding.deckExpander.setOnClickListener {

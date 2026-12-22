@@ -78,6 +78,7 @@ import com.ichi2.anki.cardviewer.Gesture
 import com.ichi2.anki.cardviewer.ViewerCommand
 import com.ichi2.anki.common.annotations.NeedsTest
 import com.ichi2.anki.common.crashreporting.CrashReportService
+import com.ichi2.anki.common.destinations.BrowserDestination
 import com.ichi2.anki.common.destinations.CardInfoDestination
 import com.ichi2.anki.common.destinations.CardInfoDestination.EntryPoint
 import com.ichi2.anki.common.destinations.NoteEditorDestination
@@ -132,9 +133,8 @@ import com.ichi2.anki.settings.enums.DayTheme
 import com.ichi2.anki.snackbar.showSnackbar
 import com.ichi2.anki.startup.ensureStorageIsReady
 import com.ichi2.anki.ui.internationalization.sentenceCase
-import com.ichi2.anki.ui.windows.reviewer.ReviewerFragment
 import com.ichi2.anki.ui.windows.reviewer.ReedFlowStudyToolsBottomSheet
-import com.ichi2.anki.common.destinations.BrowserDestination
+import com.ichi2.anki.ui.windows.reviewer.ReviewerFragment
 import com.ichi2.anki.utils.ext.cardStatsNoCardClean
 import com.ichi2.anki.utils.ext.flag
 import com.ichi2.anki.utils.ext.getLongOrNull
@@ -402,8 +402,9 @@ open class Reviewer :
                 SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { Themes.isNightTheme },
             navigationBarStyle =
                 if (answerButtonsAtBottom) {
-                    // The answer area is `showAnswerColor` (dark) in every theme.
-                    SystemBarStyle.dark(Color.TRANSPARENT)
+                    SystemBarStyle.auto(Color.TRANSPARENT, EDGE_TO_EDGE_DARK_SCRIM) {
+                        Themes.isNightTheme
+                    }
                 } else if (immersive) {
                     // use a translucent scrim if there are no answer buttons
                     // auto() draws nothing over gesture navigation, so use dark/light.
@@ -1507,7 +1508,9 @@ open class Reviewer :
             ReedFlowStudyToolsBottomSheet.Action.BURY -> buryCard()
             ReedFlowStudyToolsBottomSheet.Action.SUSPEND -> suspendCard()
             ReedFlowStudyToolsBottomSheet.Action.DECK_OPTIONS -> {
-                val intent = com.ichi2.anki.pages.DeckOptions.getIntent(this, getColUnsafe.decks.current().id)
+                val intent =
+                    com.ichi2.anki.pages.DeckOptions
+                        .getIntent(this, getColUnsafe.decks.current().id)
                 deckOptionsLauncher.launch(intent)
             }
             ReedFlowStudyToolsBottomSheet.Action.RESET_PROGRESS -> showResetCardDialog()

@@ -10,7 +10,7 @@
     android:background="?attr/selectableItemBackground"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:minHeight="76dp"
+    android:minHeight="62dp"
     android:gravity="center_vertical"
     android:orientation="horizontal"
     android:paddingStart="@dimen/deck_picker_left_padding"
@@ -32,6 +32,7 @@
         android:layout_height="wrap_content"
         android:layout_toEndOf="@+id/indent_view"
         android:layout_toStartOf="@+id/counts_layout"
+        android:layout_marginEnd="10dp"
         android:orientation="horizontal"
         android:gravity="center_vertical">
         <ImageButton
@@ -39,19 +40,20 @@
             android:layout_height="wrap_content"
             android:layout_width="wrap_content"
             android:minWidth="48dp"
+            android:minHeight="48dp"
             android:padding="12dp"
             android:background="?attr/selectableItemBackgroundBorderless" />
         <com.ichi2.ui.FixedTextView
             android:id="@+id/deck_name"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:minHeight="48dp"
+            android:minHeight="42dp"
             android:background="@color/transparent"
             android:gravity="start|center_vertical"
             android:maxLines="2"
             android:ellipsize="end"
-            android:textColor="?android:textColorPrimary"
-            android:textSize="17sp"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="16sp"
             android:textStyle="normal"
             tools:text="Deck name" />
     </LinearLayout>
@@ -62,9 +64,8 @@
         android:background="?attr/selectableItemBackground"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:minHeight="48dp"
-        android:minWidth="86dp"
-        android:gravity="end"
+        android:minHeight="42dp"
+        android:gravity="end|center_vertical"
         android:layout_alignParentEnd="true"
         android:layout_centerVertical="true" >
         <com.ichi2.ui.FixedTextView
@@ -73,11 +74,16 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
+            android:layout_marginEnd="5dp"
+            android:minWidth="34dp"
             android:gravity="center"
-            android:paddingStart="7dip"
-            android:paddingEnd="5dip"
+            android:paddingStart="8dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="4dp"
             android:background="@drawable/reedflow_count_pill"
-            android:textSize="14sp"
+            android:textSize="13sp"
+            android:textStyle="bold"
             tools:text="10" />
 
         <com.ichi2.ui.FixedTextView
@@ -86,11 +92,16 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
+            android:layout_marginEnd="5dp"
+            android:minWidth="34dp"
             android:gravity="center"
-            android:paddingStart="7dip"
-            android:paddingEnd="5dip"
+            android:paddingStart="8dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="4dp"
             android:background="@drawable/reedflow_count_pill"
-            android:textSize="14sp"
+            android:textSize="13sp"
+            android:textStyle="bold"
             tools:text="42" />
 
         <com.ichi2.ui.FixedTextView
@@ -99,12 +110,15 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
-            android:layout_marginEnd="6dip"
+            android:minWidth="34dp"
             android:gravity="center"
-            android:paddingStart="7dip"
-            android:textSize="14sp"
-            android:paddingEnd="7dip"
+            android:paddingStart="8dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="4dp"
             android:background="@drawable/reedflow_count_pill"
+            android:textSize="13sp"
+            android:textStyle="bold"
             tools:text="13" />
     </LinearLayout>
 </RelativeLayout>

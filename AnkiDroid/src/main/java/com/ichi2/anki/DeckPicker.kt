@@ -2545,6 +2545,7 @@ open class DeckPicker :
             todayLearningCount.text = counts.second.toString()
             todayReviewCount.text = counts.third.toString()
             todayStartReview.isEnabled = total > 0
+            todayStartReview.alpha = if (total > 0) 1f else 0.48f
             todayDueHint.isVisible = total == 0
             if (total == 0) {
                 todayDueHint.setText(CommonR.string.reedflow_today_no_cards)

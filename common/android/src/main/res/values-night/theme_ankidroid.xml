@@ -4,11 +4,13 @@
     <style name="Base.Theme.AnkiDroid" parent="@style/Theme.Material3.DayNight.NoActionBar">
         <!-- Android colors -->
         <item name="colorPrimary">@color/reedflow_dark_ink</item>
+        <item name="colorOnPrimary">@color/reedflow_dark_paper</item>
         <item name="colorSurface">@color/reedflow_dark_paper</item>
         <item name="colorSecondary">@color/reedflow_dark_secondary</item>
+        <item name="colorOnSecondary">@color/reedflow_dark_paper</item>
         <item name="colorOnSurface">@color/reedflow_dark_ink</item>
         <item name="colorOnBackground">@color/reedflow_dark_ink</item>
-        <item name="colorPrimaryContainer">@color/reedflow_dark_elevated</item>
+        <item name="colorPrimaryContainer">@color/reedflow_dark_card</item>
         <item name="colorOnPrimaryContainer">@color/reedflow_dark_ink</item>
         <item name="android:colorBackground">@color/reedflow_dark_paper</item>
         <item name="android:windowBackground">@color/reedflow_dark_paper</item>
@@ -26,15 +28,18 @@
         <item name="colorTertiaryContainer">@color/reedflow_dark_selected</item>
         <item name="colorOnTertiaryContainer">@color/reedflow_dark_ink</item>
         <item name="colorOnSecondaryContainer">@color/reedflow_dark_ink</item>
-        <item name="colorSurfaceContainerHigh">@color/reedflow_dark_elevated</item>
-        <item name="colorSurfaceContainer">@color/reedflow_dark_paper</item>
+        <item name="colorSurfaceContainerHigh">@color/reedflow_dark_card</item>
+        <item name="colorSurfaceContainer">@color/reedflow_dark_elevated</item>
         <item name="preferenceCategoryTitleTextColor">@color/reedflow_dark_secondary</item>
         <!-- Navigation drawer -->
         <item name="navDrawerItemColor">@color/drawer_item_text</item>
         <item name="navDrawerItemBackground">@drawable/drawer_item_background_dark</item>
         <!-- Action bar styles -->
         <item name="appBarColor">@color/reedflow_dark_paper</item>
+        <item name="actionBarTextColor">@color/reedflow_dark_ink</item>
         <item name="bottomNavActiveIconColor">@color/reedflow_dark_ink</item>
+        <item name="fabNormalColor">@color/reedflow_dark_ink</item>
+        <item name="fabPressedColor">@color/reedflow_dark_secondary</item>
         <!-- Deck list colors -->
         <item name="selectedRowBackgroundColor">@color/reedflow_dark_selected</item>
         <item name="dynDeckColor">@color/reedflow_dark_secondary</item>
@@ -50,20 +55,25 @@
         <item name="hardButtonBackground">@color/reedflow_dark_hard_background</item>
         <item name="goodButtonBackground">@color/reedflow_dark_good_background</item>
         <item name="easyButtonBackground">@color/reedflow_dark_easy_background</item>
-        <item name="topBarColor">@color/reedflow_dark_elevated</item>
+        <item name="topBarColor">@color/reedflow_dark_card</item>
         <item name="maxTimerColor">@color/material_red_300</item>
         <item name="colorSurfaceDim">@color/reedflow_dark_elevated</item>
-        <item name="colorSurfaceBright">@color/reedflow_dark_paper</item>
-        <item name="againTextColor">@color/reedflow_dark_learning</item>
-        <item name="hardTextColor">@color/reedflow_dark_secondary</item>
-        <item name="goodTextColor">@color/reedflow_dark_review</item>
-        <item name="easyTextColor">@color/reedflow_dark_secondary</item>
+        <item name="colorSurfaceBright">@color/reedflow_dark_card</item>
+        <item name="againTextColor">@color/reedflow_dark_again_text</item>
+        <item name="hardTextColor">@color/reedflow_dark_hard_text</item>
+        <item name="goodTextColor">@color/reedflow_dark_good_text</item>
+        <item name="easyTextColor">@color/reedflow_dark_easy_text</item>
+        <item name="againButtonTextColor">@color/reedflow_dark_again_text</item>
+        <item name="hardButtonTextColor">@color/reedflow_dark_hard_text</item>
+        <item name="goodButtonTextColor">@color/reedflow_dark_good_text</item>
+        <item name="easyButtonTextColor">@color/reedflow_dark_easy_text</item>
         <item name="againBackgroundColor">@color/reedflow_dark_again_background</item>
         <item name="hardBackgroundColor">@color/reedflow_dark_hard_background</item>
         <item name="goodBackgroundColor">@color/reedflow_dark_good_background</item>
         <item name="easyBackgroundColor">@color/reedflow_dark_easy_background</item>
         <!-- Study Screen button drawables -->
-        <item name="showAnswerColor">@color/reedflow_dark_ink</item>
+        <item name="showAnswerColor">@color/reedflow_dark_paper</item>
+        <item name="showAnswerTextColor">@color/reedflow_dark_paper</item>
         <!-- Card Browser Colors -->
         <item name="cardBrowserDivider">@color/white</item>
         <!-- Browser colors -->

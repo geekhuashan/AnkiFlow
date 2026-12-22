@@ -1,12 +1,12 @@
-Memorize qualquer coisa com AnkiDroid!
+Memorize qualquer coisa com AnkiFlow!
 
-AnkiDroid permite-lhe memorizar fichas de pergunta/resposta eficientemente ao mostrá-las antes que as esqueça. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
+AnkiFlow permite-lhe memorizar fichas de pergunta/resposta eficientemente ao mostrá-las antes que as esqueça. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
 
 Estude todo o tipo de coisas, onde e quando quiser. Faça bom uso do seu tempo livre em viagens de autocarro, em filas de supermercado ou em qualquer outra situação!
 
 Crie os seus próprios baralhos de fichas ou transfira baralhos gratuitos compilados para vários idiomas e tópicos (disponíveis mais de 6.000).
 
-Adicione material através da aplicação Anki para Pc ou diretamente através da AnkiDroid. A aplicação até suporta a adição automática de material a partir de um dicionário!
+Adicione material através da aplicação Anki para Pc ou diretamente através da AnkiFlow. A aplicação até suporta a adição automática de material a partir de um dicionário!
 
 ★ Funcionalidades principais:
 • conteúdos de ficha suportados: texto, imagens, sons, LaTeX
@@ -33,4 +33,4 @@ Adicione material através da aplicação Anki para Pc ou diretamente através d
 • gestão de baralhos dinâmica
 • modo noturno
 • 27 localizações
-• Podem ser transferidas do site da Web todas as versões anteriores da AnkiDroid
+• Podem ser transferidas do site da Web todas as versões anteriores da AnkiFlow

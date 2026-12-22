@@ -1,12 +1,12 @@
-AnkiDroid bilan istalgan narsani eslab qoling!
+AnkiFlow bilan istalgan narsani eslab qoling!
 
-AnkiDroid sizga fleş-kartalarni endi unutay deganingizda körsatib, juda samarali örganişga yordam beradi. U Windows, Linux va macOSʼda mavjud Anki oraliqli takrorlaş dasturiga (şu jumladan sinxronizatsiyaga ham) töliq mos keladi.
+AnkiFlow sizga fleş-kartalarni endi unutay deganingizda körsatib, juda samarali örganişga yordam beradi. U Windows, Linux va macOSʼda mavjud Anki oraliqli takrorlaş dasturiga (şu jumladan sinxronizatsiyaga ham) töliq mos keladi.
 
 Turli xil narsalarni istalgan joy va istalgan vaqtingizda örganing. Avtobus safarlarida, supermarket navbatlarida yoki boşqa har qanday kutiş holatidagi böş vaqtingizdan unumli foydalaning!
 
 Özingizni fleşka-kartalaringizni yarating yoki köplab tillar va mavzular uçun tuzilgan bepul dastalarni yuklab oling (6000 dan ortiq mavjud).
 
-Anki Desktop orqali yoki töğridan-töğri AnkiDroid orqali material qöşing. Ilova hatto luğatdan avtomatik ravişda material qöşişni ham qöllab-quvvatlaydi!
+Anki Desktop orqali yoki töğridan-töğri AnkiFlow orqali material qöşing. Ilova hatto luğatdan avtomatik ravişda material qöşişni ham qöllab-quvvatlaydi!
 
 ★ Asosiy jihatlar:
 • qöllab-quvvatlanadigan fleş-karta tarkibi: matn, rasmlar, ovoz, LaTeX
@@ -33,4 +33,4 @@ Anki Desktop orqali yoki töğridan-töğri AnkiDroid orqali material qöşing. 
 • dinamik dastalar bilan işlaş
 • tungi rejim
 • 27 lokalizatsiya
-• AnkiDroidʼni barça oldingi versiyalarini veb-saytdan yuklab oliş mumkin
+• AnkiFlowʼni barça oldingi versiyalarini veb-saytdan yuklab oliş mumkin

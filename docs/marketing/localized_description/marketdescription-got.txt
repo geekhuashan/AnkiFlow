@@ -1,6 +1,6 @@
 𐍈𐌰𐍂𐌾𐌰𐌼𐌼𐌴𐌷 𐌼𐌹𐌸 𐌰𐌽𐌺𐌴𐌹𐌳𐍂𐌰𐌿𐌳 𐌲𐌰𐌼𐌿𐌽𐌽𐍉𐌽!
 
-AnkiDroid lets you learn flashcards very efficiently by showing them just before you will forget. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
+AnkiFlow lets you learn flashcards very efficiently by showing them just before you will forget. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
 
 𐌻𐌰𐌹𐍃𐌴𐌹 𐌸𐌿𐌺 𐌰𐌻𐌻 𐌸𐌰𐍄𐌴𐌹 𐍅𐌹𐌻𐌴𐌹𐍃 𐍈𐌰𐌽 𐌾𐌰𐌷 𐌸𐌹𐍃𐍈𐌰𐍂𐌿𐌷 𐌸𐌰𐌳𐌴𐌹 𐌲𐌰𐌲𐌲𐌹𐍃. Make good use of idle times on bus trips, in supermarket queues or any other waiting situation!
 

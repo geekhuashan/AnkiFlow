@@ -1,12 +1,12 @@
-Hafalkan semuanya dengan AnkiDroid!
+Hafalkan semuanya dengan AnkiFlow!
 
-AnkiDroid memungkinkan Anda mempelajari kartu flash secara efisien dengan menampilkannya sesaat sebelum Anda lupa. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
+AnkiFlow memungkinkan Anda mempelajari kartu flash secara efisien dengan menampilkannya sesaat sebelum Anda lupa. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
 
 Belajar banyak hal di mana pun dan kapan pun Anda inginkan. Manfaatkan waktu luang saat naik bus, di antrean supermarket atau saat ada waktu luang lainnya!
 
 Buat dek sendiri atau unduh dek gratis dari berbagai macam bahasa dan topik (lebih dari 6000 tersedia).
 
-Tambahkan materi melalui aplikasi desktop Anki atau langsung melalui AnkiDroid. Aplikasi ini juga mendukung menambah materi secara otomatis dari sebuah kamus!
+Tambahkan materi melalui aplikasi desktop Anki atau langsung melalui AnkiFlow. Aplikasi ini juga mendukung menambah materi secara otomatis dari sebuah kamus!
 
 ★ Fitur utama:
 • isi kartu flash yang didukung: teks, gambar, audio, LaTeX
@@ -33,4 +33,4 @@ Tambahkan materi melalui aplikasi desktop Anki atau langsung melalui AnkiDroid. 
 • penanganan dek kartu dinamis
 • mode malam
 • tersedia dalam 27 bahasa
-• Semua versi AnkiDroid sebelumnya dapat diunduh dari situs web
+• Semua versi AnkiFlow sebelumnya dapat diunduh dari situs web

@@ -1,12 +1,12 @@
-Iegaumē jebko ar AnkiDroid!
+Iegaumē jebko ar AnkiFlow!
 
-AnkiDroid ļauj ļoti iedarbīgi apgūt zibkartītes, rādot tās tieši pirms tās tiks aizmirstas. Tā ir pilnībā saderīga ar izkliedētāts atkārtošanas programmatūru Anki (tostarp vienādošana), kas ir pieejama Windows, Linux un macOS.
+AnkiFlow ļauj ļoti iedarbīgi apgūt zibkartītes, rādot tās tieši pirms tās tiks aizmirstas. Tā ir pilnībā saderīga ar izkliedētāts atkārtošanas programmatūru Anki (tostarp vienādošana), kas ir pieejama Windows, Linux un macOS.
 
 Apgūsti visāda veida zināšanas kur un kad vien vēlies! Lietderīgi izmanto dīkstāvē pavadīto laiku pārbraucienos ar sabiedrisko transportu, lielveikalu rindās vai jebkuros citos gadījumos, kuros jāgaida!
 
 Izveido savas zibkartīšu kavas vai lejupielādē bezmaksas kavas, kas ir izveidotas daudzās valodās un par dažādām tēmām (pieejamas vairāk kā 6000)!
 
-Pievieno vielu darbvirsmas lietotnē Anki vai uzreiz AnkiDroid! Lietotne pat atbalsta automātisku vielas  pievienošanu no vārdnīcas.
+Pievieno vielu darbvirsmas lietotnē Anki vai uzreiz AnkiFlow! Lietotne pat atbalsta automātisku vielas  pievienošanu no vārdnīcas.
 
 ★ Galvenās iespējas:
 • atbalstītais zibkartīšu saturs: teksts, attēli, skaņas, LaTeX
@@ -33,4 +33,4 @@ Pievieno vielu darbvirsmas lietotnē Anki vai uzreiz AnkiDroid! Lietotne pat atb
 • dinamiska kavu apstrāde
 • nakts izskats
 • tulkojumi 27 valodās
-• visas iepriekšējās AnkiDroid versijas var lejupielādēt tīmekļvietnē
+• visas iepriekšējās AnkiFlow versijas var lejupielādēt tīmekļvietnē

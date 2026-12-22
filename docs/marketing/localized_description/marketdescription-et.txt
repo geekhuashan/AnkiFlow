@@ -1,12 +1,12 @@
-Jäta kõik meelde AnkiDroidi abil!
+Jäta kõik meelde AnkiFlowi abil!
 
-AnkiDroid aitab sul kõik efektiivselt meelde jätta mälukaartide abil just enne seda, kui need ära unustad. See on täielikult ühilduv kordava õppimise tarkvaraga Anki (kaasa arvatud sünkroniseerimine), mis on saadaval Windowsil, Linuxil ja macOS-il.
+AnkiFlow aitab sul kõik efektiivselt meelde jätta mälukaartide abil just enne seda, kui need ära unustad. See on täielikult ühilduv kordava õppimise tarkvaraga Anki (kaasa arvatud sünkroniseerimine), mis on saadaval Windowsil, Linuxil ja macOS-il.
 
 Õpi kõiksuguseid asju kus ja millal sa iganes soovid. Kasuta aega tõhusalt bussiga reisides, ostukeskuse järjekorras ja muudes ootamist vajavates olukordades!
 
 Loo omaenda mälukaartide pakke või laadi alla tasuta kaardipakke, mis on loodud paljude keelte ja teemade jaoks (rohkem kui 6000 saadaval).
 
-Lisa materjali kasutades töölauarakendust Anki või otse AnkiDroidist. Rakendus toetab isegi materjali automaatset lisamist sõnaraamatust!
+Lisa materjali kasutades töölauarakendust Anki või otse AnkiFlowist. Rakendus toetab isegi materjali automaatset lisamist sõnaraamatust!
 
 ★ Olulised funktsioonid:
 • toetatud mälukaartide sisu: tekst, pildid, heli, LaTeX
@@ -33,4 +33,4 @@ Lisa materjali kasutades töölauarakendust Anki või otse AnkiDroidist. Rakendu
 • dünaamiline kaardipakkide käsitlemine
 • öörežiim
 • 27 tõlget
-• Kõiki vanemaid AnkiDroidi versioone saab alla laadida veebisaidilt
+• Kõiki vanemaid AnkiFlowi versioone saab alla laadida veebisaidilt

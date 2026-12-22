@@ -36,7 +36,7 @@ import com.ichi2.utils.toRGBHex
 import dev.androidbroadcast.vbpd.viewBinding
 import timber.log.Timber
 
-private const val CHANGE_LOG_URL = "https://docs.ankidroid.org/changelog.html"
+private const val CHANGE_LOG_URL = "https://github.com/geekhuashan/AnkiFlow/releases"
 
 /**
  * Shows an about box, which is a small HTML page.

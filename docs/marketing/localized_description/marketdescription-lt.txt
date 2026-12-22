@@ -1,12 +1,12 @@
-Naudokite „AnkiDroid“ ir viską atsiminkite!
+Naudokite „AnkiFlow“ ir viską atsiminkite!
 
-„AnkiDroid“ programa suteikia galimybę veiksmingai mokytis, parodydama korteles dar prieš spėjant jas pamiršti. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
+„AnkiFlow“ programa suteikia galimybę veiksmingai mokytis, parodydama korteles dar prieš spėjant jas pamiršti. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
 
 Mokykitės įvairių dalykų bet kada ir bet kur. Išnaudokite laisvą laiką keliaudami autobusu, stovėdami prekybos centro eilėje ar neturėdami ką veikti!
 
 Kurkite atminties kortelių rinkinius patys arba nemokamai juos parsisiųskite įvairiomis kalbomis ir temomis (kurių yra daugiau nei 6000).
 
-Naują medžiagą galite suvesti naudodami kompiuterinę „Anki“ versiją arba mobiliesiems įrenginiams skirtą programėlę „AnkiDroid“. Programa netgi turi galimybę pridėti medžiagą tiesiai iš žodyno!
+Naują medžiagą galite suvesti naudodami kompiuterinę „Anki“ versiją arba mobiliesiems įrenginiams skirtą programėlę „AnkiFlow“. Programa netgi turi galimybę pridėti medžiagą tiesiai iš žodyno!
 
 ★ Pagrindinės savybės:
 • palaiko tekstinį, vaizdinį, garsinį ir LaTeX turinį
@@ -33,4 +33,4 @@ Naują medžiagą galite suvesti naudodami kompiuterinę „Anki“ versiją arb
 • dinamiškas rinkinio tvarkymas
 • naktinis režimas
 • 27 lokalizacijos
-• Visas ankstesnes „AnkiDroid“ versijas galima parsisiųsti iš interneto svetainės
+• Visas ankstesnes „AnkiFlow“ versijas galima parsisiųsti iš interneto svetainės

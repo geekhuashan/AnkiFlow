@@ -1,13 +1,13 @@
-Memorează orice cu AnkiDroid! 
- 
+Memorează orice cu AnkiFlow!
 
-AnkiDroid îți permite să înveți foarte eficient cu ajutorul cartonașelor prin afișarea lor chiar înainte de a uita conținutul lor. Este în întregime compatibil cu programul de repetiție spațiată Anki (inclusiv sincronizare), care este disponibil pe Windows, Linux și macOS.
+
+AnkiFlow îți permite să înveți foarte eficient cu ajutorul cartonașelor prin afișarea lor chiar înainte de a uita conținutul lor. Este în întregime compatibil cu programul de repetiție spațiată Anki (inclusiv sincronizare), care este disponibil pe Windows, Linux și macOS.
 
 Învață și reține tot felul de lucruri, oriunde și oricând vrei. Fructifică timpul mort din călătoriile cu autobuzul, statul la coadă în supermarket-uri sau în orice altă situație asemănătoare!
 
 Creează-ți propriile pachete de cartonașe sau descarcă pachete gratuite, gata făcute în diverse limbi și domenii (peste 6000 disponibile).
 
-Adaugă informațiile dorite cu ajutorul aplicației pentru desktop Anki sau direct în AnkiDroid. Aplicația acceptă chiar și adăugarea automată a materialului dintr-un dicționar!
+Adaugă informațiile dorite cu ajutorul aplicației pentru desktop Anki sau direct în AnkiFlow. Aplicația acceptă chiar și adăugarea automată a materialului dintr-un dicționar!
 
 ★ Caracteristici principale:
 • conținutul cartonașelor permite: text, imagine, sunete, Latex
@@ -34,4 +34,4 @@ Caracteristici suplimentare:
 • control dinamic al pachetelor
 • mod de noapte
 • 27 de traduceri
-• toate versiunile anterioare AnkiDroid pot fi descărcate de pe website
+• toate versiunile anterioare AnkiFlow pot fi descărcate de pe website

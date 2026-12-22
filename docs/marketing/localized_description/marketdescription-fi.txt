@@ -1,12 +1,12 @@
-Muista mitä tahansa AnkiDroidilla!
+Muista mitä tahansa AnkiFlowilla!
 
-AnkiDroid mahdollistaa muistikorttien oppimisen erittäin tehokkaasti näyttäen ne juuri ennen kuin ehdit unohtaa ne. Se on täysin yhteensopiva Anki-aikavälikertausohjelmiston kanssa (mukaanlukien synkronisointi), joka on saatavilla Windows, Linux ja MacOS -järjestelmille.
+AnkiFlow mahdollistaa muistikorttien oppimisen erittäin tehokkaasti näyttäen ne juuri ennen kuin ehdit unohtaa ne. Se on täysin yhteensopiva Anki-aikavälikertausohjelmiston kanssa (mukaanlukien synkronisointi), joka on saatavilla Windows, Linux ja MacOS -järjestelmille.
 
 Opiskele kaikenlaisia asioita missä ja milloin haluat. Käytä hyväksesi toimettomuus bussimatkalla, ruokakaupan jonossa tai muussa odotustilanteessa!
 
 Luo omat muistikorttipakat tai lataa ilmaisia pakkoja useille kielille ja useille aiheille (yli 6000 pakkaa valmiiksi saatavilla).
 
-Lisää materiaalia työpöytäsovelluksen (Anki) kautta tai suoraan AnkiDroidista. Sovellus tukee jopa materiaalien lisäämistä automaattisesti sanakirjasta!
+Lisää materiaalia työpöytäsovelluksen (Anki) kautta tai suoraan AnkiFlowista. Sovellus tukee jopa materiaalien lisäämistä automaattisesti sanakirjasta!
 
 ★ Pääominaisuudet:
 • tuetut sisältömuodot: teksti, kuvat, äänet, LaTeX-merkinnät
@@ -33,4 +33,4 @@ Lisää materiaalia työpöytäsovelluksen (Anki) kautta tai suoraan AnkiDroidis
 • tuki dynaamisille pakoille
 • yötila
 • saatavilla 27 kielellä
-• Kaikki aiemmat AnkiDroid-versiot ovat saatavilla verkkosivuilta
+• Kaikki aiemmat AnkiFlow-versiot ovat saatavilla verkkosivuilta

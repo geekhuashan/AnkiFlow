@@ -1,12 +1,12 @@
-Memorizálj bármit az AnkiDroiddal!
+Memorizálj bármit az AnkiFlowdal!
 
-Az AnkiDroid segítségével hatékonyan tanulhatsz szókártyákat, mert akkor szedi elő újra őket, mielőtt elfelejtenéd. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
+Az AnkiFlow segítségével hatékonyan tanulhatsz szókártyákat, mert akkor szedi elő újra őket, mielőtt elfelejtenéd. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
 
 Tanulj meg akármit, bármikor, bárhol, ha rád tör a tanulhatnék! Használd ki jól a buszozás, sorban állás, vagy másféle várakozás miatt kieső időt!
 
 Készíts saját tanulókártya paklikat, vagy tölts le néhányat a több, mint 6000, különböző témájú és nyelvű ingyen elérhető pakli közül!
 
-Adj új szavakat a paklihoz az asztali Ankival, vagy közvetlenül az AnkiDroiddal. Az alkalmazással akár automatikusan is tudsz szavakat hozzáadni egy szótárból!
+Adj új szavakat a paklihoz az asztali Ankival, vagy közvetlenül az AnkiFlowdal. Az alkalmazással akár automatikusan is tudsz szavakat hozzáadni egy szótárból!
 
 ★ Fő funkciók:
 • támogatott szókártya tartalmak: szöveg, kép, hang, LaTeX
@@ -33,4 +33,4 @@ Adj új szavakat a paklihoz az asztali Ankival, vagy közvetlenül az AnkiDroidd
 • dinamikus pakli kezelés
 • éjszakai mód
 • 27 fordítás
-• minden korábbi AnkiDroid verzió letölthető a honlapról
+• minden korábbi AnkiFlow verzió letölthető a honlapról

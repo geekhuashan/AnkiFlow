@@ -1,12 +1,12 @@
-Ghi nhớ bất cứ điều gì với AnkiDroid!
+Ghi nhớ bất cứ điều gì với AnkiFlow!
 
-AnkiDroid cho phép bạn học flashcard rất hiệu quả bằng cách hiển thị chúng ngay trước khi bạn quên. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
+AnkiFlow cho phép bạn học flashcard rất hiệu quả bằng cách hiển thị chúng ngay trước khi bạn quên. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
 
 Học mọi thứ bất cứ nơi nào và bất cứ khi nào bạn muốn. Hãy tận dụng tốt thời gian nhàn rỗi trên các chuyến xe buýt, khi xếp hàng trong siêu thị hoặc bất kỳ tình huống chờ đợi nào khác!
 
 Tạo bộ thẻ flashcard của riêng bạn hoặc tải xuống bộ thẻ miễn phí được biên soạn cho nhiều ngôn ngữ và chủ đề (hơn 6000 bộ có sẵn).
 
-Thêm tài liệu thông qua ứng dụng Anki trên máy tính để bàn hoặc trực tiếp thông qua AnkiDroid. Ứng dụng thậm chí còn hỗ trợ thêm tài liệu tự động từ từ điển!
+Thêm tài liệu thông qua ứng dụng Anki trên máy tính để bàn hoặc trực tiếp thông qua AnkiFlow. Ứng dụng thậm chí còn hỗ trợ thêm tài liệu tự động từ từ điển!
 
 ★ Các tính năng chính:
 • nội dung flashcard được hỗ trợ: văn bản, hình ảnh, âm thanh, LaTeX
@@ -33,4 +33,4 @@ Thêm tài liệu thông qua ứng dụng Anki trên máy tính để bàn hoặ
 • xử lý bộ thẻ động
 • chế độ ban đêm
 • 27 bản địa hóa
-• Tất cả các phiên bản AnkiDroid trước có thể được tải xuống từ trang web
+• Tất cả các phiên bản AnkiFlow trước có thể được tải xuống từ trang web

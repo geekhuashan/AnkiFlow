@@ -1,12 +1,12 @@
-Запомни нешто со AnkiDroid!
+Запомни нешто со AnkiFlow!
 
-AnkiDroid те овозможува да ги научиш флеш картичките многу ефикасно и прикажувајќи ги пред да заборавите. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
+AnkiFlow те овозможува да ги научиш флеш картичките многу ефикасно и прикажувајќи ги пред да заборавите. It is fully compatible with the spaced repetition software Anki (including synchronization), which is available for Windows, Linux and macOS.
 
 Проучи ги сите видови на работи каде и кога сакаш. Направете добра употреба на мирни времиња на автобуски патувања, во редици во супермаркет или во каква било друга ситуација на чекање!
 
 Направете свој флеш-палуби или преземете бесплатни палуби, составени за многу јазици и теми (повеќе од 6000 достапни).
 
-Додадете материјал преку десктоп апликацијата Anki или директно преку AnkiDroid. Апликацијата дури и поддржува додавање на материјал автоматски од речникот!
+Додадете материјал преку десктоп апликацијата Anki или директно преку AnkiFlow. Апликацијата дури и поддржува додавање на материјал автоматски од речникот!
 
 ★ Клучни карактеристики:
 • Поддржен содржина на картичката: текст, слики, звуци, LaTeX
@@ -33,4 +33,4 @@ AnkiDroid те овозможува да ги научиш флеш картич
 • dynamic deck handling
 • night mode
 • 27 localisations
-• All previous AnkiDroid versions can be downloaded from the website
+• All previous AnkiFlow versions can be downloaded from the website

@@ -33,4 +33,4 @@
 • dynamic deck handling
 • night mode
 • 27 localisations
-• All previous AnkiDroid versions can be downloaded from the website
+• All previous AnkiFlow versions can be downloaded from the website

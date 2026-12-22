@@ -1,22 +1,16 @@
-> [!IMPORTANT]
-> GitHub does not auto-update apps
+## AnkiFlow Android build
 
+This release contains the current AnkiFlow Android study client. Install the
+`arm64-v8a` APK from the **Assets** section below on a 64-bit ARM Android
+device.
 
-## For regular users
+The build includes the AnkiFlow study workspace, deck management, card editing,
+reviewing and the existing Anki-compatible collection and synchronization
+capabilities.
 
-Install `arm64-v8a` from the **Assets** section below. If it fails to install, use `Parallel.A`.
+AnkiFlow builds on open-source work from the Anki ecosystem and the contributors
+who have maintained it over time. Thank you to everyone whose work makes this
+project possible.
 
-`Parallel` builds install side-by-side with the main APK, allowing you to use different settings and profiles (via the `AnkiDroid directory` advanced setting and a different AnkiWeb login).
-
-
-## For testers
-
-The builds with `full` and `play` are useful for testing our builds for different app stores:
-
-- **`full`**: F-Droid & GitHub `Parallel` apks
-- **`play`**: Google Play - does not have `MANAGE_EXTERNAL_STORAGE` permission as it is forbidden by Google, on uninstall the user is invited to delete data.
-
-
-## ABI variants
-
-We perform ABI splits to reduce APK size. In rare cases, a phone may not be using the `arm64-v8a` ABI. You can find your phone's ABI using [kamgurgul/cpu-info](https://github.com/kamgurgul/cpu-info). If disk space isn't an issue, use the `full` apk.
+This is an in-development build. Please keep a backup of your collection before
+installing it and share reproducible issues through the repository issue tracker.

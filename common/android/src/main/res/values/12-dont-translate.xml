@@ -23,7 +23,7 @@ If you want to use a string in your code that can't be translated, please use:
     </string>
     <string
         name="crowdin_test_string_do_not_translate"
-        >In order to ensure this string is not shown as untranslated, translate it the way you want. Probably using a single letter, so that it\'s quick. This string will never appear in ankidroid and is present here only to test crowdin feature.</string>
+        >In order to ensure this string is not shown as untranslated, translate it the way you want. Probably using a single letter, so that it\'s quick. This string will never appear in AnkiFlow and is present here only to test crowdin feature.</string>
 
     <string name="crowding_test_non_breaking_space">This is a string with a non breakable-space using unicode.</string>
     <string name="crowding_test_160_space">This is a string with a non&#160;breakable-space using entity.</string>

@@ -1,12 +1,12 @@
-Zapamtite bilo što uz AnkiDroid!
+Zapamtite bilo što uz AnkiFlow!
 
-AnkiDroid Vam omogućuje efikasno učenje flash kartica prikazujući ih taman prije nego što zaboravite. Potpuno je kompatibilan s programom za razmaknuto ponavljanje Anki (uključujući i sinkronizaciju), koji je dostupan za Windows, Linux i macOS.
+AnkiFlow Vam omogućuje efikasno učenje flash kartica prikazujući ih taman prije nego što zaboravite. Potpuno je kompatibilan s programom za razmaknuto ponavljanje Anki (uključujući i sinkronizaciju), koji je dostupan za Windows, Linux i macOS.
 
 Učite razne stvari bilo gdje i bilo kada. Iskoristite vrijeme kada nemate što raditi tijekom putovanja autobusom, u redovima u trgovinama ili bilo kojoj drugoj situaciji kada čekate!
 
 Stvorite vlastite špilove flash kartica ili preuzmite besplatne špilove stvorene za mnoge jezike i teme (dostupno više od 6000 njih).
 
-Dodajte materijale pomoću Anki aplikacije za računala ili direktno u AnkiDroidu. Aplikacija podržava čak i automatsko dodavanje materijala iz rječnika!
+Dodajte materijale pomoću Anki aplikacije za računala ili direktno u AnkiFlowu. Aplikacija podržava čak i automatsko dodavanje materijala iz rječnika!
 
 ★ Ključne značajke:
 • podržani dadržaj flash kartica: tekst, slike, zvuk, LaTeX
@@ -33,4 +33,4 @@ Dodajte materijale pomoću Anki aplikacije za računala ili direktno u AnkiDroid
 • dinamično upravljanje špilovima
 • noćni način rada
 • 27 prijevoda
-• sve prethodne inačice AnkiDroida mogu se preuzeti s web stranice
+• sve prethodne inačice AnkiFlowa mogu se preuzeti s web stranice

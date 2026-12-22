@@ -1,12 +1,12 @@
-Lär dig vad som helst med AnkiDroid!
+Lär dig vad som helst med AnkiFlow!
 
-AnkiDroid lär dig flashkort effektivt genom att visa dig korten precis innan du glömmer bort dem. Det är helt kompatibelt med programmet för utspridd repetition, Anki (inklusive synkronisering), som finns tillgängligt för Windows, Linux och macOS.
+AnkiFlow lär dig flashkort effektivt genom att visa dig korten precis innan du glömmer bort dem. Det är helt kompatibelt med programmet för utspridd repetition, Anki (inklusive synkronisering), som finns tillgängligt för Windows, Linux och macOS.
 
 Studera allt möjligt var och när du vill. Utnyttja inaktiv tid på bussen, i kön på affären eller när du väntar på något annat!
 
 Skapa dina egna flashkort eller ladda ner gratis kortlekar på flera olika språk och ämnen (mer än 6000 tillgängliga).
 
-Lägg till material genom skrivbordsprogrammet Anki eller direkt via AnkiDroid. Programmet stöder även att automatiskt lägga till material från en ordlista!
+Lägg till material genom skrivbordsprogrammet Anki eller direkt via AnkiFlow. Programmet stöder även att automatiskt lägga till material från en ordlista!
 
 ★ Huvudfunktioner:
 • fungerande innehåll för flashkort: text, bilder, ljud och LaTeX
@@ -33,4 +33,4 @@ Lägg till material genom skrivbordsprogrammet Anki eller direkt via AnkiDroid. 
 • dynamisk hantering av kortlekar
 • nattläge
 • översatt till 27 språk
-• Alla tidigare versioner av AnkiDroid kan hämtas från webbsidan
+• Alla tidigare versioner av AnkiFlow kan hämtas från webbsidan

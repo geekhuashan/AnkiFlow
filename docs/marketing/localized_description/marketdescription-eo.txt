@@ -1,12 +1,12 @@
-Parkerigu ion ajn per AnkiDroid!
+Parkerigu ion ajn per AnkiFlow!
 
-AnkiDroid ebligas al vi efike memorigi lernkartojn (fulmokartojn) per montri ilin tuj antaŭ forgeso. Ĝi estas plene kongrua kun la komputila programo Anki (inkluzive samtempigon), kiu estas disponebla por operaciumoj Windows, Linukso kaj macOS.
+AnkiFlow ebligas al vi efike memorigi lernkartojn (fulmokartojn) per montri ilin tuj antaŭ forgeso. Ĝi estas plene kongrua kun la komputila programo Anki (inkluzive samtempigon), kiu estas disponebla por operaciumoj Windows, Linukso kaj macOS.
 
 Memorigu kion ajn kaj kie ajn vi volas. Efike uzu liberan tempetojn dum vojaĝi aŭtobuse, en superbazara vico kaj ĉiam, kiam vi perdas tempon atendante!
 
 Kreu viajn proprajn lernkartojn aŭ senpage alŝutu kartarojn pri multaj lingvoj kaj temoj (pli ol 6000 disponeblaj).
 
-Aldonu lern-enhavon per komputila programo Anki aŭ senpere per AnkiDroid. La aplikaĵo eĉ subtenas aŭtomate aldoni materialon el vortaro!
+Aldonu lern-enhavon per komputila programo Anki aŭ senpere per AnkiFlow. La aplikaĵo eĉ subtenas aŭtomate aldoni materialon el vortaro!
 
 ★ Ĉefaj ebloj:
 • subtenata enhavo por kartoj: teksto; bildoj, sonoj, LateX
@@ -33,4 +33,4 @@ Aldonu lern-enhavon per komputila programo Anki aŭ senpere per AnkiDroid. La ap
 • vigla traktado de kartaroj
 • nokta reĝimo
 • pli ol 27 lingvoj de la fasado
-• ĉiuj eksaj versioj de AnkiDroid estas elŝuteblaj el la retejo
+• ĉiuj eksaj versioj de AnkiFlow estas elŝuteblaj el la retejo

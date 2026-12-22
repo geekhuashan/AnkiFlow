@@ -1,12 +1,12 @@
-Zapamiętasz cokolwiek zechcesz z AnkiDroidem!
+Zapamiętasz cokolwiek zechcesz z AnkiFlowem!
 
-AnkiDroid pomaga efektywnie zapamiętywać fiszki wyświetlając je tuż przed ich zapomnieniem. Jest w pełni kompatybilny z opartym na inteligentnych powtórkach SRS programem Anki (łącznie z synchronizacją), który jest dostępny dla systemu Windows, Linux oraz macOS.
+AnkiFlow pomaga efektywnie zapamiętywać fiszki wyświetlając je tuż przed ich zapomnieniem. Jest w pełni kompatybilny z opartym na inteligentnych powtórkach SRS programem Anki (łącznie z synchronizacją), który jest dostępny dla systemu Windows, Linux oraz macOS.
 
 Ucz się czego tylko chcesz, gdziekolwiek zechcesz. Wykorzystaj wolny czas podczas dojazdów autobusem, w kolejce sklepowej lub kiedykolwiek musisz na coś czekać!
 
 Twórz własne talie lub pobierz któreś z darmowych, opracowanych dla wielu języków oraz dziedzin (dostępnych jest ponad 6000).
 
-Dodawaj materiał za pomocą programu Anki na komputerze lub bezpośrednio w AnkiDroidzie. Aplikacja umożliwia nawet dodawanie materiału automatycznie z poziomu słownika!
+Dodawaj materiał za pomocą programu Anki na komputerze lub bezpośrednio w AnkiFlowzie. Aplikacja umożliwia nawet dodawanie materiału automatycznie z poziomu słownika!
 
 ★ Najważniejsze cechy:
 • karty mogą zawierać: tekst, obrazki, dźwięki, LaTeX
@@ -33,4 +33,4 @@ Dodawaj materiał za pomocą programu Anki na komputerze lub bezpośrednio w Ank
 • dynamiczna obsługa talii
 • tryb nocny
 • 27 wersji językowych
-• Wszystkie poprzednie wersje AnkiDroid można pobrać z serwisu WWW
+• Wszystkie poprzednie wersje AnkiFlow można pobrać z serwisu WWW

@@ -1,12 +1,12 @@
-Zapamatujte si cokoliv s AnkiDroid!
+Zapamatujte si cokoliv s AnkiFlow!
 
-AnkiDroid umožňuje velmi efektivní učení kartiček jejich zobrazením těsně předtím, než je zapomenete. Je plně kompatibilní se softwarem pro opakování v rozestupech Anki (včetně synchronizace), který je k dispozici pro Windows, Linux a macOS.
+AnkiFlow umožňuje velmi efektivní učení kartiček jejich zobrazením těsně předtím, než je zapomenete. Je plně kompatibilní se softwarem pro opakování v rozestupech Anki (včetně synchronizace), který je k dispozici pro Windows, Linux a macOS.
 
 Studium mnoha věcí kdekoliv a kdykoliv chcete. Dobré využití volného času během cesty autobusem, ve frontě v obchodě nebo kdykoliv během čekání!
 
 Vytvořte si vlastní balíčky kartiček nebo si stáhněte zdarma balíčky vytvořené pro mnoho jazyků a témat (k dispozici více než 6000).
 
-Přidání učebního materiálu prostřednictvím aplikace Anki nebo přímo přes AnkiDroid. Aplikace také podporuje automatické přidávání materiálu ze slovníku!
+Přidání učebního materiálu prostřednictvím aplikace Anki nebo přímo přes AnkiFlow. Aplikace také podporuje automatické přidávání materiálu ze slovníku!
 
 ★ Klíčové funkce:
 • podporovaný obsah kartiček: text, obrázky, zvuky, LaTeX
@@ -33,4 +33,4 @@ přidání/editace karet
 • dynamicky přizpůsobitelné balíčky
 • noční režim
 • 27 lokalizací
-• Všechny předchozí verze AnkiDroid lze stáhnout z internetu
+• Všechny předchozí verze AnkiFlow lze stáhnout z internetu

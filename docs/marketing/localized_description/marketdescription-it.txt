@@ -1,12 +1,12 @@
-Memorizza qualsiasi cosa con AnkiDroid!
+Memorizza qualsiasi cosa con AnkiFlow!
 
-AnkiDroid ti permette d'imparare flashcard in modo molto efficiente, mostrandotele poco prima del momento in cui le avresti dimenticate. È pienamente compatibile con il software di spaced repetition Anki (compresa la sincronizzazione), cui è disponibile per Windows, Linux e macOS.
+AnkiFlow ti permette d'imparare flashcard in modo molto efficiente, mostrandotele poco prima del momento in cui le avresti dimenticate. È pienamente compatibile con il software di spaced repetition Anki (compresa la sincronizzazione), cui è disponibile per Windows, Linux e macOS.
 
 Studia qualsiasi cosa dove e quando vuoi. Fa buon uso dei tempi morti sull'autobus, nelle code al supermercato o in qualsiasi altra situazione di attesa!
 
 Crea i tuoi mazzi di carte o scarica mazzi gratis già pronti per moltissime lingue e argomenti (disponibili più di 6000 mazzi).
 
-Aggiungi materiale con l'applicazione per desktop Anki o direttamente con AnkiDroid. L'applicazione supporta anche l'aggiunta automatica di materiale da un dizionario!
+Aggiungi materiale con l'applicazione per desktop Anki o direttamente con AnkiFlow. L'applicazione supporta anche l'aggiunta automatica di materiale da un dizionario!
 
 ★ Caratteristiche principali:
 • contenuti delle carte supportati: testo, immagini, audio, LaTeX
@@ -33,4 +33,4 @@ Aggiungi materiale con l'applicazione per desktop Anki o direttamente con AnkiDr
 • gestione dinamica dei mazzi
 • modalità notturna
 • 27 localizzazioni
-• Tutte le precedenti versioni di AnkiDroid possono essere scaricate dal sito Web
+• Tutte le precedenti versioni di AnkiFlow possono essere scaricate dal sito Web

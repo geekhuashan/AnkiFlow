@@ -661,10 +661,7 @@ open class DeckPicker :
             dockSettings.setOnClickListener {
                 selectFloatingDockTab(BottomNavController.NavigationItem.MORE)
             }
-            updateFloatingDockVisuals(currentFloatingDockTab, animate = false)
-            floatingDockTrack.addOnLayoutChangeListener { _, _, _, _, _, _, _, _, _ ->
-                updateFloatingDockVisuals(currentFloatingDockTab, animate = false)
-            }
+            updateFloatingDockVisuals(currentFloatingDockTab)
         }
 
         shortAnimDuration = resources.getInteger(android.R.integer.config_shortAnimTime)
@@ -825,10 +822,10 @@ open class DeckPicker :
             )
             binding.bottomNavFragmentContainer?.updatePadding(
                 top = bars.top,
-                bottom = maxOf(86.dp.toPx(this) + bars.bottom, withKeyboard.bottom),
+                bottom = maxOf(57.dp.toPx(this) + bars.bottom, withKeyboard.bottom),
             )
             deckPickerBinding.decks.updatePadding(
-                bottom = maxOf(decksBaseBottom + bars.bottom, withKeyboard.bottom),
+                bottom = maxOf(72.dp.toPx(this) + bars.bottom, withKeyboard.bottom),
             )
             deckPickerBinding.reviewSummaryTextView.updatePadding(bottom = withKeyboard.bottom)
 
@@ -2550,69 +2547,26 @@ open class DeckPicker :
     private fun selectFloatingDockTab(tab: BottomNavController.NavigationItem) {
         if (currentFloatingDockTab == tab) return
         currentFloatingDockTab = tab
-        binding.floatingDock?.root?.performHapticFeedback(android.view.HapticFeedbackConstants.CLOCK_TICK)
-        updateFloatingDockVisuals(tab, animate = true)
+        updateFloatingDockVisuals(tab)
         showFloatingDockTab(tab)
     }
 
-    private fun updateFloatingDockVisuals(
-        active: BottomNavController.NavigationItem,
-        animate: Boolean = false,
-    ) {
+    private fun updateFloatingDockVisuals(active: BottomNavController.NavigationItem) {
         val dock = binding.floatingDock ?: return
         val activeColor = MaterialColors.getColor(this, com.google.android.material.R.attr.colorOnSurface, Color.BLACK)
         val inactiveColor = MaterialColors.getColor(this, com.google.android.material.R.attr.colorOnSurfaceVariant, Color.GRAY)
         val items =
             listOf(
-                Triple(BottomNavController.NavigationItem.HOME, dock.dockToday, Pair(dock.dockTodayIcon, dock.dockTodayLabel)),
-                Triple(BottomNavController.NavigationItem.BROWSER, dock.dockBrowse, Pair(dock.dockBrowseIcon, dock.dockBrowseLabel)),
-                Triple(BottomNavController.NavigationItem.STATS, dock.dockStats, Pair(dock.dockStatsIcon, dock.dockStatsLabel)),
-                Triple(BottomNavController.NavigationItem.MORE, dock.dockSettings, Pair(dock.dockSettingsIcon, dock.dockSettingsLabel)),
+                Triple(BottomNavController.NavigationItem.HOME, dock.dockTodayIcon, dock.dockTodayLabel),
+                Triple(BottomNavController.NavigationItem.BROWSER, dock.dockBrowseIcon, dock.dockBrowseLabel),
+                Triple(BottomNavController.NavigationItem.STATS, dock.dockStatsIcon, dock.dockStatsLabel),
+                Triple(BottomNavController.NavigationItem.MORE, dock.dockSettingsIcon, dock.dockSettingsLabel),
             )
-        val activeIndex = items.indexOfFirst { it.first == active }.coerceAtLeast(0)
-        val track = dock.floatingDockTrack
-        val availableWidth = track.width - track.paddingStart - track.paddingEnd
-        if (availableWidth > 0) {
-            val pillWidth = availableWidth / items.size
-            val pill = dock.dockActivePill
-            if (pill.layoutParams.width != pillWidth) {
-                pill.layoutParams =
-                    pill.layoutParams.apply {
-                        width = pillWidth
-                    }
-            }
-            val targetX = (activeIndex * pillWidth).toFloat()
-            pill.animate().cancel()
-            if (animate) {
-                pill
-                    .animate()
-                    .translationX(targetX)
-                    .setDuration(220L)
-                    .setInterpolator(
-                        androidx.interpolator.view.animation
-                            .FastOutSlowInInterpolator(),
-                    ).start()
-            } else {
-                pill.translationX = targetX
-            }
-        }
-        items.forEach { (tab, _, views) ->
+        items.forEach { (tab, icon, label) ->
             val isSelected = tab == active
-            views.first.setColorFilter(if (isSelected) activeColor else inactiveColor)
-            views.second.setTextColor(if (isSelected) activeColor else inactiveColor)
-            views.second.setTypeface(null, if (isSelected) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
-            if (animate && isSelected) {
-                views.first.animate().cancel()
-                views.first.scaleX = 0.88f
-                views.first.scaleY = 0.88f
-                views.first
-                    .animate()
-                    .scaleX(1f)
-                    .scaleY(1f)
-                    .setDuration(190L)
-                    .setInterpolator(android.view.animation.OvershootInterpolator(1.6f))
-                    .start()
-            }
+            icon.setColorFilter(if (isSelected) activeColor else inactiveColor)
+            label.setTextColor(if (isSelected) activeColor else inactiveColor)
+            label.setTypeface(null, if (isSelected) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
         }
     }
 

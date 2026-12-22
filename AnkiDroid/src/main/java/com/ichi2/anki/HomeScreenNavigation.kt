@@ -177,17 +177,13 @@ fun showFloatingDockTab(item: NavigationItem) {
         }
     target?.let { view ->
         view.animate().cancel()
-        view.alpha = 0.88f
-        view.translationY = 5f * view.resources.displayMetrics.density
+        view.translationY = 0f
+        view.alpha = 0.92f
         view
             .animate()
             .alpha(1f)
-            .translationY(0f)
-            .setDuration(140L)
-            .setInterpolator(
-                androidx.interpolator.view.animation
-                    .FastOutSlowInInterpolator(),
-            ).start()
+            .setDuration(90L)
+            .start()
     }
 }
 

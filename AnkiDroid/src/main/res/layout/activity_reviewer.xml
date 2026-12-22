@@ -5,13 +5,15 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:focusableInTouchMode="true"
+    android:background="?attr/colorSurface"
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
     <!-- Bring in each component from separate files as we have fullscreen versions of reviewer -->
     <RelativeLayout
         android:id="@+id/front_frame"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:background="?attr/colorSurface">
         <!-- The container allows edge-to-edge padding without it being absorbed
              by the Toolbar's minHeight, so the app bar keeps its full height -->
         <FrameLayout
@@ -19,7 +21,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_alignParentTop="true"
-            android:background="?attr/appBarColor"
+            android:background="?attr/colorSurface"
             android:elevation="0dp">
 
             <include layout="@layout/include_toolbar"/>

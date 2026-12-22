@@ -6,7 +6,7 @@
     android:id="@+id/root_layout"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="?attr/colorSurfaceDim"
+    android:background="?attr/colorSurface"
     android:fitsSystemWindows="true"
     android:focusableInTouchMode="true"
     android:defaultFocusHighlightEnabled="false"
@@ -90,7 +90,11 @@
             android:layout_height="0dp"
             android:layout_weight="1"
             android:layout_marginHorizontal="@dimen/reviewer_side_margin"
-                app:strokeWidth="0dp">
+            app:cardBackgroundColor="?attr/colorSurface"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:strokeColor="?attr/colorOutlineVariant"
+            app:strokeWidth="1dp">
 
             <com.ichi2.anki.cardviewer.TypeAnswerWebViewLayout
                 android:id="@+id/web_view_layout"

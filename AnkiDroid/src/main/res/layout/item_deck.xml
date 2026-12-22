@@ -7,16 +7,19 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/deck_layout"
-    android:background="?attr/selectableItemBackground"
+    android:background="@drawable/reedflow_deck_card"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:minHeight="62dp"
+    android:layout_marginStart="8dp"
+    android:layout_marginEnd="8dp"
+    android:layout_marginBottom="8dp"
+    android:minHeight="72dp"
     android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:paddingStart="@dimen/deck_picker_left_padding"
-    android:paddingEnd="@dimen/deck_picker_right_padding"
-    android:paddingTop="10dp"
-    android:paddingBottom="10dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="13dp"
+    android:paddingBottom="13dp"
     tools:background="@android:color/holo_orange_light">
 
     <ImageButton
@@ -25,100 +28,117 @@
         android:layout_height="wrap_content"
         android:layout_width="wrap_content"
         android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
         android:background="@android:color/transparent" />
+
     <LinearLayout
         android:id="@+id/deck_name_linear_layout"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_toEndOf="@+id/indent_view"
-        android:layout_toStartOf="@+id/counts_layout"
-        android:layout_marginEnd="10dp"
         android:orientation="horizontal"
         android:gravity="center_vertical">
+
         <ImageButton
             android:id="@+id/deck_expander"
             android:layout_height="wrap_content"
             android:layout_width="wrap_content"
-            android:minWidth="48dp"
+            android:minWidth="40dp"
             android:minHeight="48dp"
-            android:padding="12dp"
+            android:padding="10dp"
             android:background="?attr/selectableItemBackgroundBorderless" />
-        <com.ichi2.ui.FixedTextView
-            android:id="@+id/deck_name"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:minHeight="42dp"
-            android:background="@color/transparent"
-            android:gravity="start|center_vertical"
-            android:maxLines="2"
-            android:ellipsize="end"
-            android:textColor="?attr/colorOnSurface"
-            android:textSize="16sp"
-            android:textStyle="normal"
-            tools:text="Deck name" />
-    </LinearLayout>
 
-    <LinearLayout
-        android:id="@+id/counts_layout"
-        android:contentDescription="@string/deck_picker_counts"
-        android:background="?attr/selectableItemBackground"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:minHeight="42dp"
-        android:gravity="end|center_vertical"
-        android:layout_alignParentEnd="true"
-        android:layout_centerVertical="true" >
-        <com.ichi2.ui.FixedTextView
-            android:id="@+id/deck_new"
-            android:contentDescription="@string/deck_picker_new"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:layout_marginEnd="5dp"
-            android:minWidth="34dp"
-            android:gravity="center"
-            android:paddingStart="8dp"
-            android:paddingTop="4dp"
-            android:paddingEnd="8dp"
-            android:paddingBottom="4dp"
-            android:background="@drawable/reedflow_count_pill"
-            android:textSize="13sp"
-            android:textStyle="bold"
-            tools:text="10" />
+            android:layout_weight="1"
+            android:layout_marginStart="2dp"
+            android:orientation="vertical">
 
-        <com.ichi2.ui.FixedTextView
-            android:id="@+id/deck_learn"
-            android:contentDescription="@string/deck_picker_lrn"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:layout_marginEnd="5dp"
-            android:minWidth="34dp"
-            android:gravity="center"
-            android:paddingStart="8dp"
-            android:paddingTop="4dp"
-            android:paddingEnd="8dp"
-            android:paddingBottom="4dp"
-            android:background="@drawable/reedflow_count_pill"
-            android:textSize="13sp"
-            android:textStyle="bold"
-            tools:text="42" />
+            <com.ichi2.ui.FixedTextView
+                android:id="@+id/deck_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/transparent"
+                android:gravity="start|center_vertical"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="16.5sp"
+                android:textStyle="bold"
+                tools:text="AI4Science" />
 
-        <com.ichi2.ui.FixedTextView
-            android:id="@+id/deck_review"
-            android:contentDescription="@string/deck_picker_rev"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:minWidth="34dp"
-            android:gravity="center"
-            android:paddingStart="8dp"
-            android:paddingTop="4dp"
-            android:paddingEnd="8dp"
-            android:paddingBottom="4dp"
-            android:background="@drawable/reedflow_count_pill"
-            android:textSize="13sp"
-            android:textStyle="bold"
-            tools:text="13" />
+            <LinearLayout
+                android:id="@+id/counts_layout"
+                android:contentDescription="@string/deck_picker_counts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="start|center_vertical"
+                android:orientation="horizontal">
+
+                <com.ichi2.ui.FixedTextView
+                    android:id="@+id/deck_total"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="12.5sp"
+                    android:textStyle="bold"
+                    tools:text="28 Total" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="7dp"
+                    android:paddingEnd="7dp"
+                    android:text="|"
+                    android:textColor="?attr/colorOutlineVariant"
+                    android:textSize="12sp" />
+
+                <com.ichi2.ui.FixedTextView
+                    android:id="@+id/deck_new"
+                    android:contentDescription="@string/deck_picker_new"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="12.5sp"
+                    tools:text="12 New" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="5dp"
+                    android:paddingEnd="5dp"
+                    android:text="·"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="12.5sp" />
+
+                <com.ichi2.ui.FixedTextView
+                    android:id="@+id/deck_learn"
+                    android:contentDescription="@string/deck_picker_lrn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="12.5sp"
+                    tools:text="7 Learning" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="5dp"
+                    android:paddingEnd="5dp"
+                    android:text="·"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="12.5sp" />
+
+                <com.ichi2.ui.FixedTextView
+                    android:id="@+id/deck_review"
+                    android:contentDescription="@string/deck_picker_rev"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textSize="12.5sp"
+                    tools:text="9 To Review" />
+            </LinearLayout>
+        </LinearLayout>
     </LinearLayout>
 </RelativeLayout>

@@ -219,6 +219,8 @@ abstract class NavigationDrawerActivity(
         }
         drawerToggle.isDrawerSlideAnimationEnabled = animationEnabled()
         drawerLayout.addDrawerListener(drawerToggle)
+        disableDrawerSwipe()
+        disableDrawerIndicator()
 
         enablePostShortcut(this)
     }
@@ -453,8 +455,7 @@ abstract class NavigationDrawerActivity(
     }
 
     protected fun restoreDrawerIcon() {
-        drawerToggle.isDrawerIndicatorEnabled = true
-        navButtonGoesBack = false
+        showBackIcon()
     }
 
     @VisibleForTesting

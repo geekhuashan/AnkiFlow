@@ -37,6 +37,10 @@
     <string name="reedflow_create_deck">Create deck</string>
     <string name="reedflow_import">Import</string>
     <string name="reedflow_check_db">Check database</string>
+    <string name="reedflow_deck_total">%1$d Total</string>
+    <string name="reedflow_deck_new_inline">%1$d New</string>
+    <string name="reedflow_deck_learn_inline">%1$d Learning</string>
+    <string name="reedflow_deck_review_inline">%1$d To Review</string>
     <plurals name="reedflow_today_due_count">
         <item quantity="one">%1$d card ready</item>
         <item quantity="other">%1$d cards ready</item>

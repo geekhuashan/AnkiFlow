@@ -37,6 +37,10 @@
     <string name="reedflow_create_deck">新建牌组</string>
     <string name="reedflow_import">导入</string>
     <string name="reedflow_check_db">检查数据库</string>
+    <string name="reedflow_deck_total">共 %1$d</string>
+    <string name="reedflow_deck_new_inline">%1$d 新卡</string>
+    <string name="reedflow_deck_learn_inline">%1$d 学习</string>
+    <string name="reedflow_deck_review_inline">%1$d 复习</string>
     <plurals name="reedflow_today_due_count">
         <item quantity="other">%1$d 张卡片待完成</item>
     </plurals>

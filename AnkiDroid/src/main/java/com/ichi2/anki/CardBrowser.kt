@@ -312,14 +312,16 @@ open class CardBrowser :
                     menu: Menu,
                     menuInflater: MenuInflater,
                 ) {
-                    if (!viewModel.isInMultiSelectMode) {
-                        restoreDrawerIcon()
-                    } else {
-                        showBackIcon()
-                    }
+                    showBackIcon()
                 }
 
-                override fun onMenuItemSelected(menuItem: MenuItem) = drawerToggle.onOptionsItemSelected(menuItem)
+                override fun onMenuItemSelected(menuItem: MenuItem): Boolean {
+                    if (menuItem.itemId == android.R.id.home && !viewModel.isInMultiSelectMode) {
+                        onBackPressedDispatcher.onBackPressed()
+                        return true
+                    }
+                    return false
+                }
             },
         )
 

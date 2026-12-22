@@ -165,18 +165,21 @@ class DeckAdapter(
                 holder.binding.deckLayout.background = background
             }
         } else {
-            holder.binding.deckLayout.setBackgroundResource(selectableItemBackground)
+            holder.binding.deckLayout.setBackgroundResource(CommonR.drawable.reedflow_deck_card)
         }
         // Set deck name and colour. Filtered decks have their own colour
         binding.deckName.text = node.lastDeckNameComponent
         binding.deckName.setTextColor(if (node.filtered) deckNameDynColor else deckNameDefaultColor)
 
         // Set the card counts and their colors
-        binding.deckNew.text = node.newCount.toString()
+        val context = binding.root.context
+        val total = node.newCount + node.lrnCount + node.revCount
+        binding.deckTotal.text = context.getString(CommonR.string.reedflow_deck_total, total)
+        binding.deckNew.text = context.getString(CommonR.string.reedflow_deck_new_inline, node.newCount)
         binding.deckNew.setTextColor(if (node.newCount == 0) zeroCountColor else newCountColor)
-        binding.deckLearn.text = node.lrnCount.toString()
+        binding.deckLearn.text = context.getString(CommonR.string.reedflow_deck_learn_inline, node.lrnCount)
         binding.deckLearn.setTextColor(if (node.lrnCount == 0) zeroCountColor else learnCountColor)
-        binding.deckReview.text = node.revCount.toString()
+        binding.deckReview.text = context.getString(CommonR.string.reedflow_deck_review_inline, node.revCount)
         binding.deckReview.setTextColor(if (node.revCount == 0) zeroCountColor else reviewCountColor)
 
         holder.binding.deckLayout.setOnClickListener { onDeckSelected(node.did) }

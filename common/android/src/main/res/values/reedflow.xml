@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <resources>
-    <string name="reedflow_brand_label">Focused study space</string>
     <string name="reedflow_decks_title">Your decks</string>
     <string name="reedflow_today_focus_label">Today’s focus</string>
     <string name="reedflow_today_title">Today</string>

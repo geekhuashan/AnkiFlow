@@ -6,18 +6,24 @@
     android:viewportWidth="96"
     android:viewportHeight="96">
     <path
-        android:fillColor="#DDE7DC"
+        android:fillColor="#E3ECE2"
         android:pathData="M18,4h60a14,14 0,0 1,14 14v60a14,14 0,0 1,-14 14H18A14,14 0,0 1,4 78V18A14,14 0,0 1,18 4z" />
     <path
         android:fillColor="@color/reedflow_ink"
-        android:pathData="M25,68 C25,53 31,39 42,29 C51,21 62,18 72,21 C64,24 56,29 50,36 C42,45 38,56 38,68 Z" />
+        android:pathData="M28,22h32c6.6,0 12,5.4 12,12v34c0,6.6 -5.4,12 -12,12H28c-6.6,0 -12,-5.4 -12,-12V34c0,-6.6 5.4,-12 12,-12z" />
     <path
-        android:fillColor="@color/reedflow_review"
-        android:pathData="M25,72 C38,70 49,64 58,54 C65,46 70,36 74,25 C75,22 78,21 80,23 C76,38 70,51 60,61 C50,71 38,77 25,78 Z" />
+        android:fillColor="@color/reedflow_paper"
+        android:pathData="M28,34h22v5H28z" />
     <path
         android:fillColor="@color/reedflow_learning"
-        android:pathData="M28,43 C36,45 43,49 49,55 C53,59 56,63 58,68 C49,65 42,61 36,56 C32,52 29,48 28,43 Z" />
+        android:pathData="M28,46h15v5H28z" />
     <path
-        android:fillColor="@color/reedflow_ink"
-        android:pathData="M21,75h49a3,3 0,0 1,0 6H21a3,3 0,0 1,0 -3z" />
+        android:fillColor="@color/reedflow_paper"
+        android:pathData="M28,58h25v5H28z" />
+    <path
+        android:fillColor="@color/reedflow_review"
+        android:pathData="M64,20 C78,26 86,39 86,54 C86,72 72,86 54,86H45l8,-8h2c13,0 23,-10 23,-24c0,-10 -5,-19 -14,-23z" />
+    <path
+        android:fillColor="@color/reedflow_learning"
+        android:pathData="M51,77h14l-8,8z" />
 </vector>

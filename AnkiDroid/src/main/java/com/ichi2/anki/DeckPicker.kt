@@ -39,6 +39,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.annotation.VisibleForTesting
 import androidx.appcompat.app.AlertDialog
+import androidx.appcompat.widget.PopupMenu
 import androidx.appcompat.widget.SearchView
 import androidx.core.app.ActivityCompat
 import androidx.core.app.ActivityCompat.OnRequestPermissionsResultCallback
@@ -560,10 +561,8 @@ open class DeckPicker :
 
         // create inherited navigation drawer layout here so that it can be used by parent class
         initNavigationDrawer()
-        if (bottomNavigationEnabled) {
-            disableDrawerSwipe()
-            disableDrawerIndicator()
-        }
+        disableDrawerSwipe()
+        disableDrawerIndicator()
         setupBottomNavigation()
         setupEdgeToEdge()
         title = resources.getString(R.string.app_name)
@@ -624,11 +623,34 @@ open class DeckPicker :
                 initiallyOpen = savedInstanceState?.getBoolean("mIsFABOpen") == true,
             )
 
+        floatingActionButtonBinding.root.isVisible = false
+        deckPickerBinding.reviewSummaryTextView.isVisible = false
+
         deckPickerBinding.todayHeader.todayStartReview.setOnClickListener {
             startReedFlowReview()
         }
+        deckPickerBinding.todayHeader.todaySyncButton.setOnClickListener {
+            sync()
+        }
         deckPickerBinding.todayHeader.todayAddCard.setOnClickListener {
             viewModel.addNote(viewModel.focusedDeck, setAsCurrent = true)
+        }
+        deckPickerBinding.todayHeader.todayMoreButton.setOnClickListener { anchor ->
+            showTodayMoreMenu(anchor)
+        }
+        binding.floatingDock?.apply {
+            dockToday.setOnClickListener {
+                deckPickerBinding.decks.smoothScrollToPosition(0)
+            }
+            dockBrowse.setOnClickListener {
+                openCardBrowser()
+            }
+            dockStats.setOnClickListener {
+                openStatistics()
+            }
+            dockSettings.setOnClickListener {
+                openSettings()
+            }
         }
 
         shortAnimDuration = resources.getInteger(android.R.integer.config_shortAnimTime)
@@ -762,6 +784,9 @@ open class DeckPicker :
             toolbar.updatePadding(left = bars.left, top = bars.top, right = bars.right)
             insets
         }
+        val todayHeaderBaseTop = deckPickerBinding.todayHeader.root.paddingTop
+        val floatingDockBaseBottom = binding.floatingDock?.root?.paddingBottom ?: 0
+        val decksBaseBottom = deckPickerBinding.decks.paddingBottom
         // Bottom padding is used. wrap_content meant margin wasn't viable
         ViewCompat.setOnApplyWindowInsetsListener(deckPickerBinding.root) { deckPickerInclude, insets ->
             val bars = insets.getInsets(systemBars() or displayCutout())
@@ -777,6 +802,15 @@ open class DeckPicker :
             deckPickerInclude.updatePadding(
                 left = if (isRtl && fragmented) 0 else bars.left,
                 right = if (!isRtl && fragmented) 0 else bars.right,
+            )
+            if (!binding.toolbarContainer.isVisible) {
+                deckPickerBinding.todayHeader.root.updatePadding(top = todayHeaderBaseTop + bars.top)
+            }
+            binding.floatingDock?.root?.updatePadding(
+                bottom = maxOf(floatingDockBaseBottom + bars.bottom, withKeyboard.bottom),
+            )
+            deckPickerBinding.decks.updatePadding(
+                bottom = maxOf(decksBaseBottom + bars.bottom, withKeyboard.bottom),
             )
             deckPickerBinding.reviewSummaryTextView.updatePadding(bottom = withKeyboard.bottom)
 
@@ -2494,6 +2528,35 @@ open class DeckPicker :
     }
 
     /** Starts the shortest review path from the ReedFlow home header. */
+    private fun showTodayMoreMenu(anchor: View) {
+        val popup = PopupMenu(this, anchor)
+        popup.menu.apply {
+            add(0, 1, 0, CommonString.reedflow_create_deck)
+            add(0, 2, 1, CommonString.reedflow_import)
+            add(0, 3, 2, CommonString.export_collection)
+            add(0, 4, 3, CommonString.model_browser_label)
+            add(0, 5, 4, CommonString.reedflow_check_db)
+            add(0, 6, 5, CommonString.help)
+        }
+        popup.setOnMenuItemClickListener { item ->
+            when (item.itemId) {
+                1 -> showCreateDeckDialog()
+                2 -> showImportDialog()
+                3 -> ExportDialogFragment.newInstance().show(supportFragmentManager, "exportDialog")
+                4 -> viewModel.openManageNoteTypes()
+                5 -> showDatabaseErrorDialog(DatabaseErrorDialogType.DIALOG_CONFIRM_DATABASE_CHECK)
+                6 ->
+                    showDialogFragment(
+                        com.ichi2.anki.dialogs.help.HelpDialog
+                            .newHelpInstance(),
+                    )
+                else -> return@setOnMenuItemClickListener false
+            }
+            true
+        }
+        popup.show()
+    }
+
     private fun startReedFlowReview() {
         launchCatchingTask {
             val targetDeckId =

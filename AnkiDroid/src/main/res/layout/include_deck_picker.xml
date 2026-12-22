@@ -62,7 +62,7 @@
                             android:fastScrollEnabled="true"
                             android:focusable="true"
                             android:paddingStart="12dp"
-                            android:paddingBottom="72dp"
+                            android:paddingBottom="108dp"
                             android:paddingEnd="12dp"
                             android:scrollbars="vertical" />
                     </com.ichi2.anki.ui.BottomFadeFrameLayout>

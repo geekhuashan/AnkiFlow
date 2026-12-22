@@ -15,7 +15,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="?attr/appBarColor"
-            android:elevation="0dp">
+            android:elevation="0dp"
+            android:visibility="gone">
 
             <include layout="@layout/include_toolbar" />
         </FrameLayout>
@@ -24,6 +25,10 @@
             android:id="@+id/deck_picker_pane"
             layout="@layout/include_deck_picker" />
     </LinearLayout>
+
+    <include
+        android:id="@+id/floating_dock"
+        layout="@layout/include_floating_dock" />
     <!-- Hidden by default. Made visible by DeckPicker when devBottomNavEnabled is true. -->
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/bottom_nav_fragment_container"

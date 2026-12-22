@@ -29,6 +29,14 @@
     <string name="reedflow_study_deck_options">牌组设置</string>
     <string name="reedflow_study_reset_progress">重置卡片进度</string>
     <string name="reedflow_study_auto_advance">自动推进</string>
+    <string name="reedflow_dock_today">今天</string>
+    <string name="reedflow_dock_browse">卡片库</string>
+    <string name="reedflow_dock_stats">统计</string>
+    <string name="reedflow_dock_settings">设置</string>
+    <string name="reedflow_more_actions">更多操作</string>
+    <string name="reedflow_create_deck">新建牌组</string>
+    <string name="reedflow_import">导入</string>
+    <string name="reedflow_check_db">检查数据库</string>
     <plurals name="reedflow_today_due_count">
         <item quantity="other">%1$d 张卡片待完成</item>
     </plurals>

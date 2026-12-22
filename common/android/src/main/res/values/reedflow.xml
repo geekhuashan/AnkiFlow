@@ -29,6 +29,14 @@
     <string name="reedflow_study_deck_options">Deck options</string>
     <string name="reedflow_study_reset_progress">Reset card progress</string>
     <string name="reedflow_study_auto_advance">Auto advance</string>
+    <string name="reedflow_dock_today">Today</string>
+    <string name="reedflow_dock_browse">Browse</string>
+    <string name="reedflow_dock_stats">Stats</string>
+    <string name="reedflow_dock_settings">Settings</string>
+    <string name="reedflow_more_actions">More actions</string>
+    <string name="reedflow_create_deck">Create deck</string>
+    <string name="reedflow_import">Import</string>
+    <string name="reedflow_check_db">Check database</string>
     <plurals name="reedflow_today_due_count">
         <item quantity="one">%1$d card ready</item>
         <item quantity="other">%1$d cards ready</item>

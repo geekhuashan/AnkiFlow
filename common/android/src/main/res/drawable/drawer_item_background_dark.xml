@@ -1,7 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:state_checked="true">
-        <color android:color="#33999999"/>
+        <inset
+            android:insetLeft="12dp"
+            android:insetTop="2dp"
+            android:insetRight="12dp"
+            android:insetBottom="2dp">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/reedflow_dark_selected" />
+                <corners android:radius="12dp" />
+            </shape>
+        </inset>
     </item>
-    <item android:drawable="@color/transparent"/>
+    <item android:state_pressed="true">
+        <inset
+            android:insetLeft="12dp"
+            android:insetTop="2dp"
+            android:insetRight="12dp"
+            android:insetBottom="2dp">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/reedflow_dark_pressed" />
+                <corners android:radius="12dp" />
+            </shape>
+        </inset>
+    </item>
+    <item android:drawable="@color/transparent" />
 </selector>

@@ -169,6 +169,26 @@ context(deckPicker: DeckPicker)
 fun showFloatingDockTab(item: NavigationItem) {
     showTab(item)
     deckPicker.floatingActionButtonBinding.root.isVisible = false
+    val target =
+        if (item == NavigationItem.HOME) {
+            deckPicker.binding.deckPickerContentWrapper
+        } else {
+            deckPicker.binding.bottomNavFragmentContainer
+        }
+    target?.let { view ->
+        view.animate().cancel()
+        view.alpha = 0.88f
+        view.translationY = 5f * view.resources.displayMetrics.density
+        view
+            .animate()
+            .alpha(1f)
+            .translationY(0f)
+            .setDuration(140L)
+            .setInterpolator(
+                androidx.interpolator.view.animation
+                    .FastOutSlowInInterpolator(),
+            ).start()
+    }
 }
 
 context(deckPicker: DeckPicker)

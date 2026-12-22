@@ -1160,12 +1160,32 @@ abstract class AbstractFlashcardViewer :
         if (animationDisabled()) {
             after.run()
         } else {
+            flipCardLayout!!.animate().cancel()
             flipCardLayout!!.alpha = 1f
             flipCardLayout!!
                 .animate()
                 .alpha(0f)
-                .setDuration(shortAnimDuration.toLong())
+                .setDuration(120L)
                 .withEndAction(after)
+            val easeContainer = easeButtonsLayout!!
+            val offsetPx = 8f * resources.displayMetrics.density
+            val interpolator =
+                androidx.interpolator.view.animation
+                    .FastOutSlowInInterpolator()
+            for (i in 0 until easeContainer.childCount) {
+                val child = easeContainer.getChildAt(i)
+                child.animate().cancel()
+                child.alpha = 0f
+                child.translationY = offsetPx
+                child
+                    .animate()
+                    .alpha(1f)
+                    .translationY(0f)
+                    .setStartDelay(i * 18L)
+                    .setDuration(170L)
+                    .setInterpolator(interpolator)
+                    .start()
+            }
         }
     }
 
@@ -1177,12 +1197,18 @@ abstract class AbstractFlashcardViewer :
         if (animationDisabled() || !easeButtonsVisible) {
             after.run()
         } else {
+            flipCardLayout?.animate()?.cancel()
             flipCardLayout?.alpha = 0f
+            flipCardLayout?.translationY = 5f * resources.displayMetrics.density
             flipCardLayout
                 ?.animate()
                 ?.alpha(1f)
-                ?.setDuration(shortAnimDuration.toLong())
-                ?.withEndAction(after)
+                ?.translationY(0f)
+                ?.setDuration(150L)
+                ?.setInterpolator(
+                    androidx.interpolator.view.animation
+                        .FastOutSlowInInterpolator(),
+                )?.withEndAction(after)
         }
         focusAnswerCompletionField()
     }

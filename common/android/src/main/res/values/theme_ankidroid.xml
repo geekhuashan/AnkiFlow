@@ -75,7 +75,7 @@
         <item name="showAnswerColor">@color/reedflow_paper</item>
         <item name="showAnswerTextColor">@color/reedflow_paper</item>
         <!-- Card Browser Colors -->
-        <item name="cardBrowserDivider">#CCCCCC</item>
+        <item name="cardBrowserDivider">@color/reedflow_hairline</item>
         <!-- Browser colors -->
         <item name="suspendedColor">#FFFFB2</item>
         <item name="buriedColor">#FFCE7C</item>

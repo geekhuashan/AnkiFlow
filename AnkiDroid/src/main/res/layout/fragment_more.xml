@@ -8,338 +8,394 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="?android:attr/colorBackground">
+    android:background="?attr/colorSurface">
 
-    <com.google.android.material.appbar.AppBarLayout
+    <TextView
+        android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="?attr/colorSurface"
-        app:statusBarForeground="?attr/appBarColor"
-        android:fitsSystemWindows="true"
-        app:elevation="0dp">
+        android:paddingStart="20dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="10dp"
+        android:text="@string/reedflow_dock_settings"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="28sp"
+        android:textStyle="bold" />
 
-        <com.google.android.material.appbar.MaterialToolbar
-            android:id="@+id/toolbar"
-            android:layout_width="match_parent"
-            android:layout_height="?attr/actionBarSize"
-            app:title="@string/bottom_nav_more"
-            app:titleTextAppearance="?attr/textAppearanceTitleLarge" />
-    </com.google.android.material.appbar.AppBarLayout>
-
-    <!-- Nested scrolling lets the bottom navigation hide on scroll -->
     <androidx.core.widget.NestedScrollView
         android:id="@+id/more_scroll_view"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="24dp">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:paddingTop="8dp">
+            android:paddingTop="4dp">
 
-            <!-- Settings -->
-            <LinearLayout
-                android:id="@+id/more_settings"
+            <!-- Primary Settings Card -->
+            <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="56dp"
-                android:paddingHorizontal="16dp">
+                app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp"
+                app:strokeColor="?attr/colorOutlineVariant"
+                app:strokeWidth="1dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_settings_black"
-                    app:tint="?attr/colorOnSurfaceVariant" />
-
-                <com.ichi2.ui.FixedTextView
+                <LinearLayout
+                    android:id="@+id/more_settings"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/settings"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                    android:background="?attr/selectableItemBackground"
+                    android:gravity="center_vertical"
+                    android:minHeight="58dp"
+                    android:paddingHorizontal="16dp">
 
-            <com.google.android.material.divider.MaterialDivider
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:layout_marginBottom="8dp"
-                android:layout_marginHorizontal="16dp" />
+                    <ImageView
+                        android:importantForAccessibility="no"
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_marginEnd="14dp"
+                        app:srcCompat="@drawable/ic_settings_black"
+                        app:tint="?attr/colorOnSurface" />
+
+                    <com.ichi2.ui.FixedTextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/settings"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="15.5sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
             <!-- Help section -->
             <com.ichi2.ui.FixedTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:paddingHorizontal="16dp"
-                android:paddingTop="8dp"
-                android:paddingBottom="4dp"
+                android:paddingTop="20dp"
+                android:paddingBottom="8dp"
                 android:text="@string/help"
-                android:textAppearance="?attr/textAppearanceLabelLarge"
-                android:textColor="?attr/colorPrimary" />
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textSize="13sp"
+                android:textStyle="bold" />
 
-            <LinearLayout
-                android:id="@+id/more_help_manual"
+            <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp"
+                app:strokeColor="?attr/colorOutlineVariant"
+                app:strokeWidth="1dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_manual_black_24dp"
-                    app:tint="?attr/colorOnSurfaceVariant" />
-
-                <com.ichi2.ui.FixedTextView
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/help_title_using_ankidroid"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                    android:orientation="vertical">
 
-            <LinearLayout
-                android:id="@+id/more_help_get_help"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                    <LinearLayout
+                        android:id="@+id/more_help_manual"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_help_black_24dp"
-                    app:tint="?attr/colorOnSurfaceVariant" />
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_manual_black_24dp"
+                            app:tint="?attr/colorOnSurfaceVariant" />
 
-                <com.ichi2.ui.FixedTextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/help_title_get_help"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/help_title_using_ankidroid"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
 
-            <LinearLayout
-                android:id="@+id/more_help_community"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="50dp"
+                        android:background="?attr/colorOutlineVariant" />
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_people_black_24dp"
-                    app:tint="?attr/colorOnSurfaceVariant" />
+                    <LinearLayout
+                        android:id="@+id/more_help_get_help"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
 
-                <com.ichi2.ui.FixedTextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/help_title_community"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_help_black_24dp"
+                            app:tint="?attr/colorOnSurfaceVariant" />
 
-            <LinearLayout
-                android:id="@+id/more_help_privacy"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/help_title_get_help"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_baseline_privacy_tip_24"
-                    app:tint="?attr/colorOnSurfaceVariant" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="50dp"
+                        android:background="?attr/colorOutlineVariant" />
 
-                <com.ichi2.ui.FixedTextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/help_title_privacy"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/more_help_community"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
 
-            <com.google.android.material.divider.MaterialDivider
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
-                android:layout_marginBottom="8dp"
-                android:layout_marginHorizontal="16dp" />
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_people_black_24dp"
+                            app:tint="?attr/colorOnSurfaceVariant" />
+
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/help_title_community"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="50dp"
+                        android:background="?attr/colorOutlineVariant" />
+
+                    <LinearLayout
+                        android:id="@+id/more_help_privacy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
+
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_baseline_privacy_tip_24"
+                            app:tint="?attr/colorOnSurfaceVariant" />
+
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/help_title_privacy"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
             <!-- Support section -->
             <com.ichi2.ui.FixedTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:paddingHorizontal="16dp"
-                android:paddingTop="8dp"
-                android:paddingBottom="4dp"
+                android:paddingTop="20dp"
+                android:paddingBottom="8dp"
                 android:text="@string/help_title_support_ankidroid"
-                android:textAppearance="?attr/textAppearanceLabelLarge"
-                android:textColor="?attr/colorPrimary" />
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textSize="13sp"
+                android:textStyle="bold" />
 
-            <LinearLayout
-                android:id="@+id/more_support_donate"
+            <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                app:cardBackgroundColor="?attr/colorSurfaceContainerHigh"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="0dp"
+                app:strokeColor="?attr/colorOutlineVariant"
+                app:strokeWidth="1dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_round_favorite_24"
-                    app:tint="?attr/colorOnSurfaceVariant" />
-
-                <com.ichi2.ui.FixedTextView
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="@string/help_item_support_opencollective_donate"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                    android:orientation="vertical">
 
-            <LinearLayout
-                android:id="@+id/more_support_translate"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                    <LinearLayout
+                        android:id="@+id/more_support_donate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_language_black_24dp"
-                    app:tint="?attr/colorOnSurfaceVariant" />
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_round_favorite_24"
+                            app:tint="?attr/colorOnSurfaceVariant" />
 
-                <com.ichi2.ui.FixedTextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/multimedia_editor_trans_translate"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/help_item_support_opencollective_donate"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
 
-            <LinearLayout
-                android:id="@+id/more_support_develop"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                    <LinearLayout
+                        android:id="@+id/more_support_translate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_build_black_24"
-                    app:tint="?attr/colorOnSurfaceVariant" />
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_language_black_24dp"
+                            app:tint="?attr/colorOnSurfaceVariant" />
 
-                <com.ichi2.ui.FixedTextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/help_item_support_develop_ankidroid"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/multimedia_editor_trans_translate"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
 
-            <LinearLayout
-                android:id="@+id/more_support_rate"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                    <LinearLayout
+                        android:id="@+id/more_support_develop"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_star_black_24"
-                    app:tint="?attr/colorOnSurfaceVariant" />
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_build_black_24"
+                            app:tint="?attr/colorOnSurfaceVariant" />
 
-                <com.ichi2.ui.FixedTextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/help_item_support_rate_ankidroid"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/help_item_support_develop_ankidroid"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
 
-            <LinearLayout
-                android:id="@+id/more_support_other"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp">
+                    <LinearLayout
+                        android:id="@+id/more_support_rate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_help_black_24dp"
-                    app:tint="?attr/colorOnSurfaceVariant" />
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_star_black_24"
+                            app:tint="?attr/colorOnSurfaceVariant" />
 
-                <com.ichi2.ui.FixedTextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/help_item_support_other_ankidroid"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/help_item_support_rate_ankidroid"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
 
-            <LinearLayout
-                android:id="@+id/more_support_feedback"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="?attr/selectableItemBackground"
-                android:gravity="center_vertical"
-                android:minHeight="48dp"
-                android:paddingHorizontal="16dp"
-                android:layout_marginBottom="16dp">
+                    <LinearLayout
+                        android:id="@+id/more_support_other"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
 
-                <ImageView
-                    android:importantForAccessibility="no"
-                    android:layout_width="24dp"
-                    android:layout_height="24dp"
-                    android:layout_marginEnd="16dp"
-                    app:srcCompat="@drawable/ic_email_black_24dp"
-                    app:tint="?attr/colorOnSurfaceVariant" />
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_help_black_24dp"
+                            app:tint="?attr/colorOnSurfaceVariant" />
 
-                <com.ichi2.ui.FixedTextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="@string/send_feedback"
-                    android:textAppearance="?attr/textAppearanceBodyLarge" />
-            </LinearLayout>
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/help_item_support_other_ankidroid"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
 
+                    <LinearLayout
+                        android:id="@+id/more_support_feedback"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="?attr/selectableItemBackground"
+                        android:gravity="center_vertical"
+                        android:minHeight="50dp"
+                        android:paddingHorizontal="16dp">
+
+                        <ImageView
+                            android:importantForAccessibility="no"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginEnd="14dp"
+                            app:srcCompat="@drawable/ic_email_black_24dp"
+                            app:tint="?attr/colorOnSurfaceVariant" />
+
+                        <com.ichi2.ui.FixedTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/send_feedback"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="14.5sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 </LinearLayout>

@@ -28,7 +28,12 @@
             android:id="@+id/toolbar_content"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="?attr/selectableItemBackground"
+            android:layout_marginEnd="8dp"
+            android:paddingStart="12dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="6dp"
+            android:background="@drawable/reedflow_reviewer_topbar"
             android:orientation="vertical">
 
             <com.ichi2.ui.FixedTextView
@@ -37,8 +42,9 @@
                 android:layout_height="wrap_content"
                 android:gravity="center_vertical"
                 android:drawableEnd="@drawable/id_arrow_drop_down"
-                android:textAppearance="?attr/textAppearanceListItem"
-                android:textColor="?attr/actionBarTextColor"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="15sp"
+                android:textStyle="bold"
                 android:maxLines="1"
                 android:ellipsize="end"
                 tools:text="Deck name here"
@@ -48,8 +54,8 @@
                 android:id="@+id/subtitle"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:textColor="?attr/actionBarTextColor"
-                android:textAppearance="?attr/textAppearanceListItemSecondary"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textSize="12sp"
                 tools:text="2 cards shown"/>
         </LinearLayout>
     </androidx.appcompat.widget.Toolbar>

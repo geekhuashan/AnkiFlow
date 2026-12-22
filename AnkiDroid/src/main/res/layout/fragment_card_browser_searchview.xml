@@ -6,7 +6,8 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/root_layout"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
 
     <LinearLayout
         android:id="@+id/browser_content"
@@ -54,7 +55,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="?attr/colorSurface"
-        app:liftOnScrollTargetViewId="@id/card_browser_list">
+        app:elevation="0dp"
+        app:liftOnScroll="false">
 
         <!-- The top inset scrolls away with the controls so results can fill the screen. -->
         <Space
@@ -66,8 +68,17 @@
         <com.google.android.material.search.SearchBar
             android:id="@+id/search_bar"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            app:navigationIcon="@drawable/ic_menu_24"
+            android:layout_height="48dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="8dp"
+            app:backgroundTint="?attr/colorSurfaceContainerHigh"
+            app:elevation="0dp"
+            app:navigationIcon="@drawable/ic_search_white"
+            app:navigationIconTint="?attr/colorOnSurfaceVariant"
+            app:strokeColor="?attr/colorOutlineVariant"
+            app:strokeWidth="1dp"
             tools:hint="Search cards/notes"
             tools:menu="@menu/card_browser" />
 
@@ -77,8 +88,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:scrollbars="none"
-            android:layout_marginTop="-8dp"
-            android:paddingHorizontal="16dp"
+            android:paddingHorizontal="20dp"
             android:clipToPadding="false"
             app:layout_scrollFlags="scroll|enterAlways">
 
@@ -88,17 +98,28 @@
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/sort_chip"
-                    android:layout_width="36dp"
+                    android:layout_width="38dp"
                     android:layout_height="wrap_content"
+                    app:chipBackgroundColor="?attr/colorSurfaceContainerHigh"
+                    app:chipCornerRadius="12dp"
+                    app:chipStrokeColor="?attr/colorOutlineVariant"
+                    app:chipStrokeWidth="1dp"
                     app:chipStartPadding="8dp"
-                    app:chipIconSize="22dp"
+                    app:chipIconSize="20dp"
+                    app:chipIconTint="?attr/colorOnSurface"
                     app:chipIcon="@drawable/ic_sort_24" />
 
                 <com.google.android.material.chip.Chip
                     android:id="@+id/decks_chip"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    app:chipBackgroundColor="?attr/colorSurfaceContainerHigh"
+                    app:chipCornerRadius="12dp"
+                    app:chipStrokeColor="?attr/colorOutlineVariant"
+                    app:chipStrokeWidth="1dp"
                     app:chipIcon="@drawable/ic_cards_star"
+                    app:chipIconTint="?attr/colorOnSurfaceVariant"
+                    android:textColor="?attr/colorOnSurface"
                     android:maxLines="1"
                     android:ellipsize="middle"
 
@@ -112,7 +133,13 @@
                         android:id="@+id/tags_chip"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        app:chipBackgroundColor="?attr/colorSurfaceContainerHigh"
+                        app:chipCornerRadius="12dp"
+                        app:chipStrokeColor="?attr/colorOutlineVariant"
+                        app:chipStrokeWidth="1dp"
                         app:chipIcon="@drawable/ic_label_outline"
+                        app:chipIconTint="?attr/colorOnSurfaceVariant"
+                        android:textColor="?attr/colorOnSurface"
                         android:maxLines="1"
                         android:ellipsize="middle"
                         tools:text="Tags"
@@ -122,7 +149,13 @@
                         android:id="@+id/card_state_chip"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        app:chipBackgroundColor="?attr/colorSurfaceContainerHigh"
+                        app:chipCornerRadius="12dp"
+                        app:chipStrokeColor="?attr/colorOutlineVariant"
+                        app:chipStrokeWidth="1dp"
                         app:chipIcon="@drawable/ic_card_state_default"
+                        app:chipIconTint="?attr/colorOnSurfaceVariant"
+                        android:textColor="?attr/colorOnSurface"
                         android:maxLines="1"
                         android:ellipsize="middle"
                         tools:text="State"
@@ -132,7 +165,13 @@
                         android:id="@+id/flags_chip"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        app:chipBackgroundColor="?attr/colorSurfaceContainerHigh"
+                        app:chipCornerRadius="12dp"
+                        app:chipStrokeColor="?attr/colorOutlineVariant"
+                        app:chipStrokeWidth="1dp"
                         app:chipIcon="@drawable/ic_flag_transparent"
+                        app:chipIconTint="?attr/colorOnSurfaceVariant"
+                        android:textColor="?attr/colorOnSurface"
                         android:maxLines="1"
                         android:ellipsize="middle"
                         tools:text="Flags"
@@ -144,17 +183,19 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
             android:orientation="horizontal"
             app:layout_scrollFlags="scroll|enterAlways">
 
 
             <ImageButton
                 android:id="@+id/toggle_row_selections"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
                 android:src="@drawable/ic_select_all_white"
                 android:background="?attr/selectableItemBackgroundBorderless"
-                app:tint="?attr/colorControlNormal"
+                app:tint="?attr/colorOnSurfaceVariant"
                 />
 
 
@@ -167,11 +208,13 @@
             </LinearLayout>
         </LinearLayout>
 
-        <LinearLayout
+        <View
             android:layout_width="match_parent"
-            android:layout_height="2dp"
+            android:layout_height="1dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
             app:layout_scrollFlags="scroll|enterAlways"
-            android:background="@drawable/browser_heading_bottom_divider"
+            android:background="?attr/colorOutlineVariant"
             />
 
     </com.google.android.material.appbar.AppBarLayout>

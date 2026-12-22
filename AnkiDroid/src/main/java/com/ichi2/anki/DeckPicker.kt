@@ -76,6 +76,7 @@ import androidx.work.WorkInfo
 import androidx.work.WorkManager
 import anki.collection.OpChanges
 import com.google.android.material.behavior.HideViewOnScrollBehavior
+import com.google.android.material.color.MaterialColors
 import com.google.android.material.progressindicator.LinearProgressIndicator
 import com.google.android.material.snackbar.BaseTransientBottomBar
 import com.google.android.material.snackbar.Snackbar
@@ -435,7 +436,11 @@ open class DeckPicker :
     internal val bottomNavBackCallback =
         object : OnBackPressedCallback(enabled = false) {
             override fun handleOnBackPressed() {
-                binding.bottomNavigation?.selectTab(NavigationItem.HOME)
+                if (binding.floatingDock != null) {
+                    selectFloatingDockTab(BottomNavController.NavigationItem.HOME)
+                } else {
+                    binding.bottomNavigation?.selectTab(NavigationItem.HOME)
+                }
             }
         }
 
@@ -639,18 +644,24 @@ open class DeckPicker :
             showTodayMoreMenu(anchor)
         }
         binding.floatingDock?.apply {
+            onBackPressedDispatcher.addCallback(this@DeckPicker, bottomNavBackCallback)
             dockToday.setOnClickListener {
-                deckPickerBinding.decks.smoothScrollToPosition(0)
+                if (currentFloatingDockTab == BottomNavController.NavigationItem.HOME) {
+                    deckPickerBinding.decks.smoothScrollToPosition(0)
+                } else {
+                    selectFloatingDockTab(BottomNavController.NavigationItem.HOME)
+                }
             }
             dockBrowse.setOnClickListener {
-                openCardBrowser()
+                selectFloatingDockTab(BottomNavController.NavigationItem.BROWSER)
             }
             dockStats.setOnClickListener {
-                openStatistics()
+                selectFloatingDockTab(BottomNavController.NavigationItem.STATS)
             }
             dockSettings.setOnClickListener {
-                openSettings()
+                selectFloatingDockTab(BottomNavController.NavigationItem.MORE)
             }
+            updateFloatingDockVisuals(currentFloatingDockTab)
         }
 
         shortAnimDuration = resources.getInteger(android.R.integer.config_shortAnimTime)
@@ -808,6 +819,10 @@ open class DeckPicker :
             }
             binding.floatingDock?.root?.updatePadding(
                 bottom = maxOf(floatingDockBaseBottom + bars.bottom, withKeyboard.bottom),
+            )
+            binding.bottomNavFragmentContainer?.updatePadding(
+                top = bars.top,
+                bottom = maxOf(86.dp.toPx(this) + bars.bottom, withKeyboard.bottom),
             )
             deckPickerBinding.decks.updatePadding(
                 bottom = maxOf(decksBaseBottom + bars.bottom, withKeyboard.bottom),
@@ -2525,6 +2540,39 @@ open class DeckPicker :
     private fun openReviewer() {
         Timber.i("Opening Reviewer")
         reviewLauncher.navigate(ReviewDeckDestination.CurrentDeck)
+    }
+
+    private var currentFloatingDockTab: BottomNavController.NavigationItem = BottomNavController.NavigationItem.HOME
+
+    private fun selectFloatingDockTab(tab: BottomNavController.NavigationItem) {
+        if (currentFloatingDockTab == tab) return
+        currentFloatingDockTab = tab
+        updateFloatingDockVisuals(tab)
+        showFloatingDockTab(tab)
+    }
+
+    private fun updateFloatingDockVisuals(active: BottomNavController.NavigationItem) {
+        val dock = binding.floatingDock ?: return
+        val activeColor = MaterialColors.getColor(this, com.google.android.material.R.attr.colorOnSurface, Color.BLACK)
+        val inactiveColor = MaterialColors.getColor(this, com.google.android.material.R.attr.colorOnSurfaceVariant, Color.GRAY)
+        val items =
+            listOf(
+                Triple(BottomNavController.NavigationItem.HOME, dock.dockToday, Pair(dock.dockTodayIcon, dock.dockTodayLabel)),
+                Triple(BottomNavController.NavigationItem.BROWSER, dock.dockBrowse, Pair(dock.dockBrowseIcon, dock.dockBrowseLabel)),
+                Triple(BottomNavController.NavigationItem.STATS, dock.dockStats, Pair(dock.dockStatsIcon, dock.dockStatsLabel)),
+                Triple(BottomNavController.NavigationItem.MORE, dock.dockSettings, Pair(dock.dockSettingsIcon, dock.dockSettingsLabel)),
+            )
+        items.forEach { (tab, container, views) ->
+            val isSelected = tab == active
+            if (isSelected) {
+                container.setBackgroundResource(CommonR.drawable.reedflow_dock_active_pill)
+            } else {
+                container.background = null
+            }
+            views.first.setColorFilter(if (isSelected) activeColor else inactiveColor)
+            views.second.setTextColor(if (isSelected) activeColor else inactiveColor)
+            views.second.setTypeface(null, if (isSelected) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
+        }
     }
 
     /** Starts the shortest review path from the ReedFlow home header. */

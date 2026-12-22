@@ -166,6 +166,12 @@ fun selectedBottomNavItem(): NavigationItem? {
 }
 
 context(deckPicker: DeckPicker)
+fun showFloatingDockTab(item: NavigationItem) {
+    showTab(item)
+    deckPicker.floatingActionButtonBinding.root.isVisible = false
+}
+
+context(deckPicker: DeckPicker)
 private fun showTab(item: NavigationItem) {
     val binding = deckPicker.binding
     val contentWrapper = checkNotNull(binding.deckPickerContentWrapper)
@@ -176,7 +182,9 @@ private fun showTab(item: NavigationItem) {
             fragmentContainer.isVisible = false
             deckPicker.supportFragmentManager.commit { hideBottomNavFragments() }
             contentWrapper.isVisible = true
-            deckPicker.floatingActionMenu.showFloatingActionButton()
+            if (binding.floatingDock == null) {
+                deckPicker.floatingActionMenu.showFloatingActionButton()
+            }
         }
         NavigationItem.BROWSER -> {
             ensureBrowserViewModel()

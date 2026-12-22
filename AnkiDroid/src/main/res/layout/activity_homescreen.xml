@@ -26,15 +26,17 @@
             layout="@layout/include_deck_picker" />
     </LinearLayout>
 
-    <include
-        android:id="@+id/floating_dock"
-        layout="@layout/include_floating_dock" />
-    <!-- Hidden by default. Made visible by DeckPicker when devBottomNavEnabled is true. -->
+    <!-- Hosts Browse / Stats / Settings tabs with zero-animation instant switching -->
     <androidx.fragment.app.FragmentContainerView
         android:id="@+id/bottom_nav_fragment_container"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:background="?attr/colorSurface"
         android:visibility="gone" />
+
+    <include
+        android:id="@+id/floating_dock"
+        layout="@layout/include_floating_dock" />
 
     <!-- Hidden by default. Made visible by DeckPicker when devBottomNavEnabled is true. -->
     <com.google.android.material.bottomnavigation.BottomNavigationView

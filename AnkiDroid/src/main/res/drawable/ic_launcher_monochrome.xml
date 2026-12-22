@@ -5,13 +5,32 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Clean minimalist stacked-card + flow glyph centered at (54,54) within 44dp safe zone -->
+    <!-- Back card top-right peek -->
     <path
-        android:fillColor="#000000"
-        android:pathData="M32,24h36c6.6,0 12,5.4 12,12v36c0,6.6 -5.4,12 -12,12H32c-6.6,0 -12,-5.4 -12,-12V36c0,-6.6 5.4,-12 12,-12z" />
+        android:strokeColor="#000000"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M43,37 v-1 a4,4 0 0,1 4,-4 h24 a4,4 0 0,1 4,4 v24 a4,4 0 0,1 -4,4 h-1" />
+    <!-- Front card frame -->
     <path
-        android:fillColor="#000000"
-        android:pathData="M72,22 C86,28 94,41 94,56 C94,74 80,88 62,88H53l8,-8h2c13,0 23,-10 23,-24c0,-10 -5,-19 -14,-23z" />
+        android:strokeColor="#000000"
+        android:strokeWidth="3.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M37,42 h26 a4.5,4.5 0 0,1 4.5,4.5 v25 a4.5,4.5 0 0,1 -4.5,4.5 h-26 a4.5,4.5 0 0,1 -4.5,-4.5 v-25 a4.5,4.5 0 0,1 4.5,-4.5 z" />
+    <!-- Card top line -->
     <path
-        android:fillColor="#000000"
-        android:pathData="M59,79h15l-8,8z" />
+        android:strokeColor="#000000"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:pathData="M40,52 h16" />
+    <!-- Flow wave line -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M40,64 C45,60 50,68 56,63 L60,60" />
 </vector>

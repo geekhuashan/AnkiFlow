@@ -99,7 +99,6 @@
         <item name="colorSurfaceInverse">#cfcfcf</item>
         <item name="colorOnSurfaceInverse">@color/material_theme_grey</item>
         <item name="colorPrimaryInverse">@color/reedflow_dark_elevated</item>
-        <item name="showAnswerTextColor">@color/reedflow_dark_paper</item>
         <!-- Introduction -->
         <item name="introductionLogoTransparent">#883d3d3d</item>
         <item name="incrementerButtonBackground">@color/material_theme_grey</item>

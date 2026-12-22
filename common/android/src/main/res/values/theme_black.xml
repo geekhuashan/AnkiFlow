@@ -3,19 +3,25 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="DuplicateCrowdInStrings">
     <style name="Base.Theme.AnkiDroid.Black" parent="Theme.AnkiDroid">
         <!-- Android colors -->
-        <item name="colorPrimary">@color/material_blue_400</item>
-        <item name="colorSecondary">@color/material_blue_500</item>
-        <item name="colorSecondaryContainer">#252525</item>
-        <item name="colorSurfaceVariant">#252525</item>
-        <item name="colorOnSurfaceVariant">#CCCCCC</item>
-        <item name="colorOutlineVariant">#555555</item>
+        <item name="colorPrimary">@color/reedflow_dark_ink</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorPrimaryContainer">#1B1C19</item>
+        <item name="colorOnPrimaryContainer">@color/reedflow_dark_ink</item>
+        <item name="colorSurface">@color/black</item>
+        <item name="colorOnSurface">@color/reedflow_dark_ink</item>
+        <item name="colorSecondary">@color/reedflow_dark_secondary</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorSecondaryContainer">#242521</item>
+        <item name="colorSurfaceVariant">#1E1F1C</item>
+        <item name="colorOnSurfaceVariant">@color/reedflow_dark_secondary</item>
+        <item name="colorOutlineVariant">#2C2D29</item>
         <item name="colorErrorContainer">#4E1517</item>
-        <item name="colorTertiary">#CCCCCC</item>
-        <item name="colorOnTertiary">#000000</item>
-        <item name="colorTertiaryContainer">@color/material_blue_900</item>
-        <item name="colorOnTertiaryContainer">@color/material_blue_100</item>
-        <item name="colorSurfaceContainerHigh">#151515</item>
-        <item name="colorSurfaceContainer">#040A0E</item>
+        <item name="colorTertiary">@color/reedflow_dark_review</item>
+        <item name="colorOnTertiary">@color/black</item>
+        <item name="colorTertiaryContainer">#242521</item>
+        <item name="colorOnTertiaryContainer">@color/reedflow_dark_ink</item>
+        <item name="colorSurfaceContainerHigh">#141513</item>
+        <item name="colorSurfaceContainer">#1C1D1A</item>
         <item name="android:colorBackground">@color/black</item>
         <item name="android:windowBackground">@color/black</item>
         <item name="preferenceCategoryTitleTextColor">?attr/colorSecondary</item>
@@ -31,35 +37,39 @@
         <item name="selectedRowBackgroundColor">#1a1a1a</item>
         <item name="dynDeckColor">@color/material_light_blue_500</item>
         <!-- Count colors -->
-        <item name="newCountColor">@color/material_blue_600</item>
-        <item name="learnCountColor">@color/material_red_400</item>
-        <item name="reviewCountColor">@color/material_green_400</item>
+        <item name="newCountColor">@color/reedflow_dark_new</item>
+        <item name="learnCountColor">@color/reedflow_dark_learning</item>
+        <item name="reviewCountColor">@color/reedflow_dark_review</item>
         <item name="buryCountColor">@color/disabled_gray_dark</item>
-        <item name="zeroCountColor">#202020</item>
+        <item name="zeroCountColor">@color/reedflow_dark_zero</item>
         <!-- Study Screen colors -->
-        <item name="showAnswerButtonBackground">#0c1215</item>
+        <item name="showAnswerButtonBackground">@color/reedflow_dark_ink</item>
         <item name="showAnswerColor">@color/black</item>
-        <item name="topBarColor">@color/black</item>
+        <item name="topBarColor">#141513</item>
         <item name="maxTimerColor">@color/material_red_300</item>
-        <item name="showAnswerTextColor">@color/white</item>
-        <item name="againButtonTextColor">@color/material_red_400</item>
-        <item name="hardButtonTextColor">@color/white</item>
-        <item name="goodButtonTextColor">@color/material_green_400</item>
-        <item name="easyButtonTextColor">@color/material_blue_700</item>
+        <item name="showAnswerTextColor">@color/black</item>
+        <item name="againButtonBackground">@color/reedflow_dark_again_background</item>
+        <item name="hardButtonBackground">@color/reedflow_dark_hard_background</item>
+        <item name="goodButtonBackground">@color/reedflow_dark_good_background</item>
+        <item name="easyButtonBackground">@color/reedflow_dark_easy_background</item>
+        <item name="againButtonTextColor">@color/reedflow_dark_again_text</item>
+        <item name="hardButtonTextColor">@color/reedflow_dark_hard_text</item>
+        <item name="goodButtonTextColor">@color/reedflow_dark_good_text</item>
+        <item name="easyButtonTextColor">@color/reedflow_dark_easy_text</item>
 
         <item name="colorSurfaceDim">#0C0C0C</item>
         <item name="colorSurfaceBright">#151515</item>
-        <item name="againTextColor">@color/material_red_200</item>
-        <item name="hardTextColor">@color/material_orange_200</item>
-        <item name="goodTextColor">@color/material_light_green_200</item>
-        <item name="easyTextColor">@color/material_light_blue_A100</item>
-        <item name="againBackgroundColor">#170e0e</item>
-        <item name="hardBackgroundColor">#19120c</item>
-        <item name="goodBackgroundColor">#0e1310</item>
-        <item name="easyBackgroundColor">#0c1317</item>
+        <item name="againTextColor">@color/reedflow_dark_again_text</item>
+        <item name="hardTextColor">@color/reedflow_dark_hard_text</item>
+        <item name="goodTextColor">@color/reedflow_dark_good_text</item>
+        <item name="easyTextColor">@color/reedflow_dark_easy_text</item>
+        <item name="againBackgroundColor">@color/reedflow_dark_again_background</item>
+        <item name="hardBackgroundColor">@color/reedflow_dark_hard_background</item>
+        <item name="goodBackgroundColor">@color/reedflow_dark_good_background</item>
+        <item name="easyBackgroundColor">@color/reedflow_dark_easy_background</item>
         <!-- Study Screen button drawables -->
-        <item name="answerButtonRef">@drawable/footer_button_all_black</item>
-        <item name="answerButtonRippleRef">@drawable/footer_button_all_black_ripple</item>
+        <item name="answerButtonRef">@drawable/footer_button</item>
+        <item name="answerButtonRippleRef">@drawable/footer_button_ripple</item>
         <!-- Card Browser Colors -->
         <item name="cardBrowserDivider">@color/white</item>
         <!-- Browser colors -->

@@ -20,7 +20,8 @@ xmlns:android="http://schemas.android.com/apk/res/android">
         <include layout="@layout/include_reviewer_flashcard_fullscreen"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:layout_below="@id/mic_tool_bar_layer"/>
+            android:layout_below="@id/mic_tool_bar_layer"
+            android:layout_above="@id/bottom_area_layout"/>
         <include
             layout="@layout/include_reviewer_whiteboard_editor"
             android:layout_width="wrap_content"

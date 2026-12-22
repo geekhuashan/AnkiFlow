@@ -14,6 +14,8 @@
     <string name="reedflow_today_review">Review</string>
     <string name="reedflow_today_add_card">Add card</string>
     <string name="reedflow_study_browse">Browse cards</string>
+    <string name="reedflow_study_options_label">Deck</string>
+    <string name="reedflow_study_options_queue_title">Today’s queue</string>
     <string name="reedflow_study_tools">Study tools</string>
     <string name="reedflow_study_tools_title">This study session</string>
     <string name="reedflow_study_current_card">Current card</string>

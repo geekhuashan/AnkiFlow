@@ -1039,6 +1039,7 @@ abstract class AbstractFlashcardViewer :
         whiteboardContainer.layoutParams = whiteboardContainerParams
         cardFrame!!.layoutParams = flashcardContainerParams
         touchLayer!!.layoutParams = touchLayerContainerParams
+        answerArea.bringToFront()
     }
 
     protected open fun createWebView(): WebView {

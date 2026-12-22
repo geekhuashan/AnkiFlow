@@ -52,12 +52,12 @@
     <FrameLayout
         android:id="@+id/answer_options_layout"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="wrap_content">
 
         <LinearLayout
             android:id="@+id/ease_buttons"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_height="wrap_content"
             android:paddingStart="2dp"
             android:paddingEnd="2dp"
             android:visibility="gone"

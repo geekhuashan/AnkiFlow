@@ -146,9 +146,9 @@ android {
         //
         // This ensures the correct ordering between the various types of releases (dev < alpha < beta < release) which is
         // needed for upgrades to be offered correctly.
-        versionCode = 22600210
+        versionCode = 22600211
         // If you change this to a new version, you probably also want to update .gradle/workflows/milestone.yml for the new version...
-        versionName = "2.26.0beta10"
+        versionName = "2.26.0beta11"
         testApplicationId = "com.ichi2.anki.tests"
         vectorDrawables.useSupportLibrary = true
         testInstrumentationRunner = "com.ichi2.testutils.NewCollectionPathTestRunner"
@@ -364,7 +364,14 @@ android {
         isCoreLibraryDesugaringEnabled = true
     }
 
+    androidResources {
+        localeFilters += listOf("en", "zh-rCN", "zh-rTW")
+    }
+
     packagingOptions {
+        jniLibs {
+            useLegacyPackaging = true
+        }
         resources {
             excludes += listOf("META-INF/DEPENDENCIES")
         }

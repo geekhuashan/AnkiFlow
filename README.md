@@ -43,11 +43,11 @@ AnkiDroid/build/outputs/apk/full/release/AnkiDroid-full-arm64-v8a-release.apk
 
 ## 下载 APK
 
-当前公开测试版为 `beta-0.1.10`，应用内版本号为 `2.26.0beta10`。本版移除了底部导航栏的阴影叠加、滑动灰色色块与图标弹跳缩放动效，改为零阴影、1dp 细线分隔的纯平极简贴底导航栏，Tab 切换采用干净利落的 `90ms` 轻过渡。该版本只包含 arm64-v8a ABI，并启用 R8 压缩，文件大小约为 40 MB。
+当前公开测试版为 `beta-0.1.11`，应用内版本号为 `2.26.0beta11`。本版对安装包进行了无损瘦身（仅保留中英文语言资源并开启 JNI `.so` 包内压缩），在零功能损失的前提下将 APK 体积从约 40 MB 压缩至约 20 MB（19.96 MB）。该版本只包含 arm64-v8a ABI，并启用 R8 压缩。
 
 [下载 AnkiFlow Android APK（arm64-v8a release）](artifacts/AnkiFlow-full-arm64-v8a-release.apk)
 
-[打开 AnkiFlow beta-0.1.10 Release](https://github.com/geekhuashan/AnkiFlow/releases/tag/beta-0.1.10)
+[打开 AnkiFlow beta-0.1.11 Release](https://github.com/geekhuashan/AnkiFlow/releases/tag/beta-0.1.11)
 
 该 APK 使用项目现有的 fallback release keystore 签名。当前构建跳过了 `lintVitalFullRelease`，因为资源检查会把未使用资源和重复英文文案作为 fatal error，APK 压缩、打包和 v2 签名验证已完成。
 
